@@ -1,0 +1,1513 @@
+Order ID,Order Date,Region,Category,Sales Channel,Quantity,Unit Price,Discount,Sales,Profit,Customer Rating
+ORD-10000,2024-03-06,North,Furniture,Online,17,306.1,0.0,5319.54,958.61,3.7
+ORD-10001,2025-07-18,East,Furniture,Online,2,348.93,0.05,832.65,67.57,4.1
+ORD-10002,2025-04-22,East,Electronics,Retail Store,15,417.29,0.1,7281.85,1130.28,3.2
+ORD-10003,2024-11-16,West,Clothing,Retail Store,10,63.15,0.05,700.71,62.65,4.1
+ORD-10004,2024-11-12,East,Groceries,Retail Store,15,19.2,0.0,319.17,29.81,3.1
+ORD-10005,2025-09-18,North,Electronics,Online,9,455.93,0.0,4983.07,945.32,3.4
+ORD-10006,2024-03-03,South,Furniture,Retail Store,4,373.76,0.05,1526.78,304.11,2.8
+ORD-10007,2025-05-24,,Books,Online,15,23.52,0.0,414.3,111.0,3.9
+ORD-10008,2024-05-27,Central,Electronics,Retail Store,12,330.85,0.1,4170.07,843.29,5.0
+ORD-10009,2024-03-09,East,Clothing,Retail Store,9,57.45,0.0,529.09,142.11,3.9
+ORD-10010,2025-01-19,West,Groceries,Online,8,16.78,0.05,151.89,33.75,4.4
+ORD-10011,2025-12-13,West,Electronics,Online,7,581.41,0.05,5062.25,1061.62,5.0
+ORD-10012,2025-06-21,South,Electronics,Retail Store,10,438.76,0.15,5194.5,37.56,4.2
+ORD-10013,2025-07-09,Central,Electronics,Distributor,5,340.05,0.0,2023.41,440.58,3.5
+ORD-10014,2025-06-07,West,Books,Retail Store,6,20.74,0.0,146.73,15.63,3.6
+ORD-10015,2025-07-27,Central,Electronics,Distributor,6,349.17,0.0,2506.13,232.84,4.0
+ORD-10016,2025-01-09,West,Electronics,Distributor,1,517.91,0.05,584.25,52.24,3.6
+ORD-10017,2024-04-03,West,Electronics,Online,18,452.07,0.0,8396.43,2192.51,3.7
+ORD-10018,2025-09-05,North,Electronics,Retail Store,5,510.33,0.1,3087.32,597.85,4.6
+ORD-10019,2024-11-24,East,Clothing,Online,4,73.3,0.0,326.13,94.16,4.6
+ORD-10020,2024-12-31,North,Electronics,Online,3,484.82,0.0,1636.27,483.31,3.0
+ORD-10021,2024-09-27,West,Clothing,Online,19,64.05,0.05,1329.48,334.39,3.5
+ORD-10022,2024-05-13,West,Clothing,Distributor,10,69.16,0.1,723.1,42.84,3.7
+ORD-10023,2025-11-07,East,Groceries,Retail Store,7,18.08,0.15,155.86,30.9,4.4
+ORD-10024,2025-07-24,South,Electronics,Online,8,549.64,0.1,5255.46,1127.3,4.7
+ORD-10025,2025-04-15,North,Books,Online,2,14.44,0.05,33.53,8.27,5.0
+ORD-10026,2024-10-20,West,Clothing,Online,6,62.02,0.1,409.46,25.95,3.7
+ORD-10027,2025-08-23,West,Electronics,Retail Store,5,373.39,0.1,2250.57,125.34,3.8
+ORD-10028,2025-02-02,East,Groceries,Distributor,16,18.24,0.0,331.62,93.93,4.4
+ORD-10029,2024-11-19,West,Books,Online,2,21.78,0.05,48.38,4.51,3.6
+ORD-10030,2024-11-24,West,Furniture,Online,9,285.64,0.1,2859.53,317.68,3.9
+ORD-10031,2024-06-14,East,Books,Retail Store,16,16.26,0.0,274.86,49.56,3.8
+ORD-10032,2024-03-08,North,Clothing,Online,16,54.2,0.1,887.1,50.9,2.4
+ORD-10033,2025-02-08,Central,Clothing,Retail Store,10,67.34,0.05,766.57,45.64,4.1
+ORD-10034,2025-10-10,East,Books,Online,5,16.45,0.05,100.5,27.51,3.9
+ORD-10035,2024-02-16,West,Furniture,Online,7,226.84,0.0,1612.89,440.1,4.8
+ORD-10036,2025-09-18,Central,Groceries,Online,5,18.49,0.1,112.27,25.9,4.0
+ORD-10037,2025-08-27,South,Furniture,Distributor,13,347.56,0.15,5452.88,368.64,3.2
+ORD-10038,2024-07-21,West,Groceries,Online,6,12.3,0.0,78.91,10.13,3.8
+ORD-10039,2025-04-06,North,Clothing,Online,12,52.52,0.0,729.74,126.75,2.7
+ORD-10040,2024-04-30,Central,Electronics,Retail Store,13,577.46,0.0,7815.49,1404.68,3.3
+ORD-10041,2025-07-07,North,Clothing,Distributor,18,67.49,0.0,1444.89,117.37,4.4
+ORD-10042,2025-05-26,East,Furniture,Online,8,319.89,0.2,3006.97,455.36,3.9
+ORD-10043,2024-09-15,South,Electronics,Online,19,398.06,0.05,8231.39,2257.6,4.6
+ORD-10044,2024-02-19,North,Electronics,Retail Store,8,395.76,0.0,3219.21,631.97,2.8
+ORD-10045,2025-12-09,East,Furniture,Online,13,217.11,0.0,3506.77,580.08,3.9
+ORD-10046,2024-11-21,Central,Electronics,Retail Store,13,511.69,0.2,7392.34,490.89,3.7
+ORD-10047,2025-10-13,North,Electronics,Online,16,326.66,0.0,6391.8,646.45,4.6
+ORD-10048,2025-05-09,South,Groceries,Online,9,10.54,0.1,110.91,9.82,4.4
+ORD-10049,2025-07-22,North,Groceries,Online,16,17.07,0.0,326.25,62.14,4.4
+ORD-10050,2025-07-08,North,Groceries,Retail Store,7,19.04,0.0,158.57,27.75,4.9
+ORD-10051,2024-05-22,South,Furniture,Online,10,346.17,0.1,3630.04,544.17,3.8
+ORD-10052,2024-09-22,East,Books,Online,10,19.66,0.0,214.44,57.21,4.8
+ORD-10053,2024-12-06,West,Clothing,Online,14,59.5,0.1,929.99,73.98,3.4
+ORD-10054,2024-12-29,West,Electronics,Retail Store,12,432.76,0.0,5838.7,502.63,3.4
+ORD-10055,2024-02-01,West,Electronics,Online,2,402.65,0.1,813.85,31.26,4.5
+ORD-10056,2025-02-02,West,Groceries,Retail Store,16,15.2,0.1,276.35,16.45,3.1
+ORD-10057,2024-04-22,South,Electronics,Retail Store,15,431.41,0.1,6719.36,1044.9,4.3
+ORD-10058,2025-06-26,Central,Clothing,Online,2,63.53,0.0,150.64,38.84,4.1
+ORD-10059,2025-05-13,North,Books,Distributor,19,24.78,0.1,551.12,124.06,4.6
+ORD-10060,2025-11-04,West,Electronics,Distributor,13,583.65,0.2,9336.2,1117.78,4.0
+ORD-10061,2025-06-27,North,Electronics,Online,2,336.26,0.0,797.58,134.54,4.0
+ORD-10062,2024-09-24,West,Books,Online,10,18.62,0.0,203.23,23.17,4.3
+ORD-10063,2025-12-07,North,Clothing,Online,16,48.51,0.15,963.82,89.94,3.6
+ORD-10064,2024-10-26,South,Electronics,Online,6,410.07,0.0,2712.36,415.35,3.6
+ORD-10065,2024-08-25,South,Books,Retail Store,18,17.45,0.1,339.59,75.19,4.3
+ORD-10066,2025-10-23,West,Books,Distributor,8,16.09,0.1,157.86,21.64,4.0
+ORD-10067,2024-09-27,North,Clothing,Distributor,5,69.51,0.0,379.69,49.27,3.8
+ORD-10068,2024-02-25,South,Clothing,Online,7,59.87,0.05,426.98,50.61,4.0
+ORD-10069,2024-12-08,South,Furniture,Online,10,375.46,0.05,4194.35,356.62,5.0
+ORD-10070,2025-08-03,West,Electronics,Online,14,323.8,0.0,5433.63,1532.77,3.7
+ORD-10071,2024-05-18,Central,Clothing,Retail Store,18,44.41,0.15,837.16,13.46,3.7
+ORD-10072,2024-12-03,West,Furniture,Online,4,282.59,0.0,1260.82,104.43,3.0
+ORD-10073,2024-04-04,East,Groceries,Distributor,19,11.22,0.0,220.04,26.46,4.0
+ORD-10074,2025-05-16,South,Groceries,Distributor,11,12.86,0.15,165.73,30.39,4.4
+ORD-10075,2024-12-13,Central,Electronics,Online,3,581.23,0.0,1950.9,380.74,4.5
+ORD-10076,2024-08-29,North,Clothing,Retail Store,18,49.52,0.15,964.93,137.68,4.1
+ORD-10077,2024-06-14,North,Electronics,Retail Store,7,368.49,0.0,2725.19,432.49,4.6
+ORD-10078,2025-02-16,South,Books,Retail Store,12,20.88,0.05,285.91,20.04,4.4
+ORD-10079,2025-05-03,South,Furniture,Online,14,299.64,0.0,4896.04,1313.88,4.7
+ORD-10080,2025-11-17,East,Clothing,Online,1,62.9,0.1,77.68,5.61,4.6
+ORD-10081,2024-11-15,Central,Clothing,Retail Store,5,55.56,0.1,308.15,11.49,4.9
+ORD-10082,2024-04-27,West,Furniture,Online,14,358.82,0.15,5224.76,684.42,3.9
+ORD-10083,2025-08-30,South,Groceries,Retail Store,7,11.75,0.2,99.35,-0.17,3.2
+ORD-10084,2025-04-04,South,Groceries,Online,1,14.36,0.1,16.62,0.85,4.4
+ORD-10085,2025-05-26,West,Clothing,Retail Store,1,66.83,0.1,78.53,16.18,4.5
+ORD-10086,2024-03-11,South,Groceries,Retail Store,16,18.31,0.05,299.98,48.94,4.9
+ORD-10087,2024-08-16,Central,Books,Online,3,18.43,0.2,59.61,1.97,4.8
+ORD-10088,2025-07-14,East,Clothing,Online,2,62.44,0.1,148.83,15.88,5.0
+ORD-10089,2025-08-30,East,Clothing,Retail Store,11,44.49,0.15,591.12,97.79,4.4
+ORD-10090,2024-11-13,Central,Electronics,Online,3,360.99,0.0,1200.54,113.57,4.1
+ORD-10091,2025-08-10,South,Groceries,Retail Store,13,11.12,0.05,173.62,14.0,3.2
+ORD-10092,2025-09-06,East,Clothing,Retail Store,11,68.2,0.1,907.95,150.34,4.2
+ORD-10093,2024-10-09,East,Clothing,Online,13,52.37,0.0,746.56,159.42,3.7
+ORD-10094,2025-10-17,South,Electronics,Retail Store,10,510.41,0.0,6249.03,1836.85,4.1
+ORD-10095,2024-07-29,North,Books,Retail Store,15,14.8,0.2,237.97,14.85,4.0
+ORD-10096,2024-06-23,South,Furniture,Retail Store,13,365.26,0.05,5031.33,348.76,4.3
+ORD-10097,2025-05-13,North,Groceries,Online,8,18.02,0.0,168.75,33.46,3.9
+ORD-10098,2025-04-09,West,Electronics,Online,1,339.01,0.0,392.88,86.61,4.6
+ORD-10099,2024-04-12,North,Books,Online,6,14.29,0.0,88.74,9.82,2.4
+ORD-10100,2025-08-30,South,Electronics,Distributor,3,330.2,0.1,1196.52,181.43,4.1
+ORD-10101,2024-05-25,Central,Electronics,Distributor,1,545.48,0.2,572.57,13.46,4.7
+ORD-10102,2025-08-10,East,Books,Retail Store,6,16.82,0.2,121.21,20.1,5.0
+ORD-10103,2024-01-06,West,Books,Online,4,20.58,0.1,82.46,17.62,4.4
+ORD-10104,2025-08-04,West,Electronics,Retail Store,2,430.09,0.1,1031.33,128.42,5.0
+ORD-10105,2025-07-28,South,Clothing,Retail Store,6,70.64,0.0,507.16,148.44,4.1
+ORD-10106,2025-07-23,West,Groceries,Retail Store,10,14.9,0.15,178.03,39.26,4.0
+ORD-10107,2025-04-30,South,Books,Online,4,20.01,0.0,93.33,10.12,4.3
+ORD-10108,2024-12-10,West,Furniture,Distributor,6,388.04,0.0,2602.53,418.74,4.0
+ORD-10109,2025-05-29,West,Clothing,Online,1,47.4,0.2,55.74,6.25,3.5
+ORD-10110,2024-07-21,Central,Groceries,Online,1,17.98,0.15,19.22,0.45,3.7
+ORD-10111,2025-07-23,Central,Groceries,Distributor,3,10.97,0.0,39.32,6.46,3.3
+ORD-10112,2025-02-09,North,Groceries,Online,9,14.8,0.1,151.67,13.26,4.3
+ORD-10113,2024-12-01,South,Clothing,Online,13,73.91,0.05,1071.06,283.24,4.0
+ORD-10114,2025-01-04,East,Electronics,Retail Store,15,494.61,0.0,8356.71,1425.23,3.8
+ORD-10115,2025-02-19,South,Books,Distributor,12,22.22,0.0,304.54,75.46,3.7
+ORD-10116,2024-01-28,West,Books,Online,12,17.16,0.0,207.82,34.31,4.3
+ORD-10117,2024-04-12,Central,Groceries,Retail Store,18,14.27,0.05,265.83,22.33,4.5
+ORD-10118,2024-06-28,South,Electronics,Online,5,413.98,0.05,2196.79,537.98,3.3
+ORD-10119,2024-03-24,Central,Electronics,Online,16,455.79,0.05,7499.93,413.18,3.2
+ORD-10120,2024-11-16,Central,Groceries,Online,18,14.66,0.0,292.8,27.03,4.6
+ORD-10121,2025-05-02,Central,Electronics,Retail Store,11,403.26,0.2,5175.68,311.39,3.2
+ORD-10122,2025-04-22,North,Books,Online,16,17.67,0.1,328.9,59.57,4.3
+ORD-10123,2024-12-09,South,Furniture,Online,3,255.15,0.15,855.36,68.58,5.0
+ORD-10124,2025-09-16,North,Groceries,Retail Store,17,13.79,0.0,284.53,26.91,5.0
+ORD-10125,2025-02-16,North,Books,Retail Store,11,15.8,0.1,198.32,19.82,4.4
+ORD-10126,2024-02-27,North,Furniture,Retail Store,5,366.98,0.15,1870.72,110.18,4.4
+ORD-10127,2025-07-12,East,Furniture,Retail Store,2,318.38,0.0,758.44,61.58,5.0
+ORD-10128,2025-02-23,North,Clothing,Online,14,46.82,0.0,749.54,148.15,2.6
+ORD-10129,2025-04-08,South,Clothing,Online,9,66.98,0.0,698.4,73.79,3.7
+ORD-10130,2025-02-16,Central,Clothing,Online,6,72.52,0.0,496.51,71.12,4.5
+ORD-10131,2025-02-08,Central,Clothing,Retail Store,8,50.55,0.05,460.35,90.26,3.8
+ORD-10132,2024-03-07,Central,Books,Online,19,15.81,0.0,307.18,73.58,4.7
+ORD-10133,2025-02-12,North,Clothing,Online,9,42.31,0.0,434.0,59.87,4.0
+ORD-10134,2025-08-03,West,Electronics,Online,2,327.76,0.1,785.73,80.48,4.1
+ORD-10135,2024-08-09,West,Furniture,Online,6,347.21,0.0,2240.93,301.0,3.8
+ORD-10136,2025-03-16,North,Furniture,Distributor,3,387.69,0.0,1338.33,388.81,3.7
+ORD-10137,2024-01-23,Central,Electronics,Retail Store,14,327.12,0.1,4614.18,331.83,3.7
+ORD-10138,2024-09-10,East,Electronics,Online,16,516.98,0.0,8988.37,1081.3,4.2
+ORD-10139,2024-11-14,Central,Groceries,Retail Store,16,11.15,0.0,197.83,35.2,3.5
+ORD-10140,2025-12-18,North,Furniture,Retail Store,13,316.58,0.0,5126.1,623.58,4.6
+ORD-10141,2024-06-05,West,Books,Online,15,23.07,0.0,364.54,41.73,4.4
+ORD-10142,2024-07-20,North,Electronics,Online,8,411.99,0.05,3522.8,268.06,4.7
+ORD-10143,2024-10-25,Central,Electronics,Retail Store,12,317.95,0.0,4204.78,928.57,3.3
+ORD-10144,2025-12-25,West,Groceries,Online,3,15.86,0.0,59.38,12.75,3.0
+ORD-10145,2025-09-14,North,Books,Retail Store,11,25.89,0.2,345.45,42.5,4.0
+ORD-10146,2024-01-26,South,Furniture,Retail Store,11,256.37,0.2,2844.21,426.99,5.0
+ORD-10147,2024-06-19,South,Electronics,Retail Store,1,366.16,0.0,387.48,58.82,4.8
+ORD-10148,2025-08-22,North,Electronics,Distributor,11,348.46,0.0,4619.36,1302.91,3.7
+ORD-10149,2024-02-12,North,Clothing,Retail Store,14,61.99,0.05,880.34,190.42,4.3
+ORD-10150,2025-09-16,Central,Clothing,Retail Store,7,63.47,0.15,539.23,98.16,4.4
+ORD-10151,2024-07-24,Central,Furniture,Online,11,352.61,0.15,4151.02,679.16,3.2
+ORD-10152,2025-10-31,East,Electronics,Retail Store,6,518.33,0.0,3822.51,607.24,4.8
+ORD-10153,2024-08-02,Central,Clothing,Retail Store,6,74.13,0.0,477.38,67.92,3.9
+ORD-10154,2024-11-13,West,Books,Distributor,3,23.67,0.05,78.72,11.65,3.9
+ORD-10155,2025-04-28,North,Groceries,Retail Store,7,12.73,0.15,103.85,2.74,4.0
+ORD-10156,2024-04-02,,Clothing,Online,16,62.01,0.15,1023.42,106.72,4.7
+ORD-10157,2025-02-10,North,Electronics,Retail Store,18,395.3,0.0,8104.73,725.3,3.5
+ORD-10158,2025-01-03,Central,Furniture,Distributor,13,269.36,0.05,3942.99,220.29,3.0
+ORD-10159,2025-07-26,South,Furniture,Retail Store,12,377.75,0.0,5420.97,1544.6,4.2
+ORD-10160,2025-12-28,North,Groceries,Retail Store,12,16.64,0.1,249.39,45.3,2.8
+ORD-10161,2025-04-29,South,Books,Retail Store,10,25.7,0.2,299.6,31.04,3.8
+ORD-10162,2024-10-25,West,Books,Retail Store,9,19.0,0.05,188.45,24.51,4.7
+ORD-10163,2024-10-23,Central,Books,Online,12,20.45,0.0,270.28,55.55,4.3
+ORD-10164,2024-11-01,East,Books,Online,15,19.85,0.05,328.85,82.59,4.6
+ORD-10165,2025-08-17,North,Books,Retail Store,8,15.29,0.05,147.2,29.22,4.4
+ORD-10166,2024-08-22,Central,Electronics,Distributor,11,378.91,0.15,4502.02,619.24,5.0
+ORD-10167,2024-05-01,West,Electronics,Distributor,9,457.46,0.0,4287.75,777.13,3.6
+ORD-10168,2024-09-01,East,Furniture,Online,6,222.13,0.15,1444.15,117.05,4.2
+ORD-10169,2024-01-17,East,Clothing,Online,6,75.53,0.0,455.66,106.48,3.7
+ORD-10170,2024-03-18,Central,Electronics,Online,2,348.44,0.0,715.26,211.59,4.6
+ORD-10171,2024-03-06,South,Groceries,Retail Store,9,12.28,0.0,112.98,19.6,4.0
+ORD-10172,2025-07-17,North,Clothing,Retail Store,14,69.55,0.0,1161.44,193.13,5.0
+ORD-10173,2025-06-11,North,Clothing,Distributor,14,45.49,0.0,751.8,130.95,3.7
+ORD-10174,2025-05-23,West,Electronics,Online,19,558.08,0.1,12448.24,1538.85,4.8
+ORD-10175,2024-12-03,Central,Furniture,Retail Store,1,340.63,0.0,379.94,113.2,4.4
+ORD-10176,2025-06-07,West,Electronics,Retail Store,15,333.53,0.0,5899.03,1389.17,4.0
+ORD-10177,2024-04-27,West,Books,Online,16,22.3,0.0,371.1,59.01,4.3
+ORD-10178,2025-10-19,South,Clothing,Distributor,9,64.74,0.0,713.76,115.44,4.2
+ORD-10179,2024-12-31,East,Groceries,Retail Store,6,17.32,0.15,116.91,11.66,4.2
+ORD-10180,2025-11-15,North,Furniture,Online,7,359.08,0.2,3102.35,-36.99,3.9
+ORD-10181,2024-04-21,South,Furniture,Online,13,339.3,0.0,4578.57,897.95,3.6
+ORD-10182,2024-12-29,West,Clothing,Distributor,17,63.1,0.1,1206.05,251.47,3.8
+ORD-10183,2025-05-23,Central,Groceries,Retail Store,13,13.4,0.1,204.51,35.86,3.0
+ORD-10184,2024-12-27,Central,Groceries,Retail Store,10,16.78,0.2,188.55,4.46,4.5
+ORD-10185,2024-11-21,Central,Electronics,Retail Store,13,573.38,0.0,8283.57,1989.44,3.3
+ORD-10186,2024-05-01,North,Books,Online,2,21.05,0.0,43.84,10.45,3.9
+ORD-10187,2024-10-05,Central,Electronics,Retail Store,12,494.37,0.05,6497.24,732.62,4.4
+ORD-10188,2024-06-23,South,Books,Distributor,1,19.25,0.15,20.4,2.9,4.5
+ORD-10189,2024-08-08,West,Electronics,Online,19,519.15,0.1,10607.02,1743.89,2.9
+ORD-10190,2025-05-14,Central,Furniture,Retail Store,17,389.58,0.05,7754.64,1859.2,3.9
+ORD-10191,2025-04-05,Central,Groceries,Online,10,11.94,0.0,138.21,15.19,
+ORD-10192,2025-03-19,West,Electronics,Online,8,369.65,0.1,3405.84,248.16,4.0
+ORD-10193,2024-09-21,South,Clothing,Online,14,61.42,0.15,937.62,104.93,4.8
+ORD-10194,2025-12-01,East,Clothing,Distributor,13,59.33,0.0,956.19,85.78,3.5
+ORD-10195,2024-03-04,West,Electronics,Online,14,469.32,0.1,6712.24,815.07,2.8
+ORD-10196,2024-09-07,East,Groceries,Online,10,10.94,0.05,118.77,27.13,4.5
+ORD-10197,2024-03-27,East,Books,Retail Store,5,18.85,0.05,97.03,8.51,3.7
+ORD-10198,2024-09-04,East,Books,Online,2,21.0,0.05,45.55,7.11,2.9
+ORD-10199,2025-12-03,East,Furniture,Retail Store,6,315.33,0.1,2346.83,581.43,3.9
+ORD-10200,2024-09-24,North,Clothing,Distributor,11,65.66,0.2,788.3,71.97,4.7
+ORD-10201,2025-10-25,Central,Electronics,Online,9,509.46,0.05,5626.22,926.25,3.2
+ORD-10202,2024-12-27,North,Electronics,Online,10,488.22,0.0,5485.79,1113.26,5.0
+ORD-10203,2025-05-25,Central,Electronics,Distributor,6,528.37,0.0,3723.92,450.3,3.5
+ORD-10204,2024-11-29,North,Books,Online,18,21.5,0.0,431.13,48.45,4.1
+ORD-10205,2024-07-13,East,Books,Online,7,20.45,0.0,152.66,34.96,3.3
+ORD-10206,2025-07-11,,Groceries,Distributor,17,15.96,0.0,323.08,53.98,4.0
+ORD-10207,2025-12-08,East,Clothing,Distributor,8,45.64,0.05,453.52,53.87,3.9
+ORD-10208,2024-07-11,East,Clothing,Retail Store,9,51.83,0.0,497.14,43.2,3.1
+ORD-10209,2025-07-22,Central,Clothing,Retail Store,12,60.99,0.0,874.25,232.67,5.0
+ORD-10210,2024-07-09,North,Clothing,Distributor,5,73.43,0.1,391.04,14.51,3.7
+ORD-10211,2025-06-07,Central,Clothing,Retail Store,5,66.45,0.0,391.76,95.98,3.7
+ORD-10212,2025-07-29,West,Electronics,Retail Store,8,339.41,0.1,3249.97,370.62,4.6
+ORD-10213,2024-11-24,West,Electronics,Retail Store,16,474.91,0.2,8452.1,944.2,5.0
+ORD-10214,2025-06-21,North,Books,Retail Store,3,16.66,0.05,59.17,6.48,4.7
+ORD-10215,2024-07-17,North,Clothing,Retail Store,9,68.42,0.0,657.53,75.08,3.3
+ORD-10216,2024-02-27,South,Books,Online,13,23.93,0.0,317.16,62.59,4.1
+ORD-10217,2024-03-11,South,Electronics,Retail Store,14,475.23,0.05,6812.72,1417.29,2.9
+ORD-10218,2024-11-22,West,Clothing,Retail Store,9,63.29,0.05,633.2,62.06,4.5
+ORD-10219,2025-10-20,Central,Electronics,Online,2,406.42,0.0,996.01,175.3,3.0
+ORD-10220,2024-04-03,East,Furniture,Online,1,290.33,0.05,299.58,45.78,3.5
+ORD-10221,2024-11-28,West,Electronics,Retail Store,9,548.31,0.05,5495.87,563.41,4.0
+ORD-10222,2025-05-28,North,Electronics,Online,16,510.3,0.0,9599.23,1961.23,4.3
+ORD-10223,2024-05-27,West,Books,Online,1,20.24,0.1,21.26,1.32,3.8
+ORD-10224,2025-06-10,North,Furniture,Online,17,276.28,0.0,5542.82,1065.02,4.9
+ORD-10225,2024-08-11,West,Clothing,Online,13,43.81,0.0,613.02,64.34,4.4
+ORD-10226,2025-08-13,South,Clothing,Retail Store,1,47.15,0.15,56.68,6.34,4.4
+ORD-10227,2025-02-26,East,Clothing,Online,7,48.95,0.0,392.17,58.26,3.3
+ORD-10228,2025-02-03,South,Clothing,Online,5,55.44,0.1,315.08,40.8,5.0
+ORD-10229,2024-05-09,East,Electronics,Retail Store,19,569.92,0.05,11306.86,1700.83,3.5
+ORD-10230,2024-12-04,Central,Books,Online,11,20.06,0.0,246.2,68.87,5.0
+ORD-10231,2025-09-17,Central,Groceries,Online,7,12.61,0.2,107.16,9.41,5.0
+ORD-10232,2024-01-15,South,Groceries,Retail Store,6,11.45,0.0,69.03,17.95,4.3
+ORD-10233,2025-07-07,South,Clothing,Retail Store,11,54.18,0.0,708.85,91.9,4.6
+ORD-10234,2024-12-25,East,Electronics,Retail Store,1,535.25,0.2,601.06,34.54,2.2
+ORD-10235,2025-06-09,West,Books,Retail Store,5,18.6,0.1,109.72,5.1,3.9
+ORD-10236,2025-04-29,North,Furniture,Distributor,4,349.05,0.1,1627.62,199.49,4.7
+ORD-10237,2024-11-11,West,Electronics,Online,12,531.73,0.0,7069.1,1605.49,4.6
+ORD-10238,2024-08-13,Central,Furniture,Retail Store,13,229.95,0.0,3219.69,851.28,3.3
+ORD-10239,2025-04-02,Central,Groceries,Retail Store,9,15.98,0.1,166.33,25.7,3.8
+ORD-10240,2024-04-12,East,Clothing,Online,3,76.53,0.0,237.61,52.47,2.5
+ORD-10241,2025-03-02,South,Groceries,Distributor,8,14.12,0.0,129.44,15.4,4.2
+ORD-10242,2024-03-10,South,Groceries,Online,17,10.96,0.1,190.72,7.28,
+ORD-10243,2025-04-19,West,Electronics,Distributor,4,564.29,0.0,2623.56,666.83,4.7
+ORD-10244,2025-04-03,East,Books,Retail Store,4,24.6,0.0,113.83,13.29,4.7
+ORD-10245,2024-03-02,North,Clothing,Retail Store,3,60.8,0.0,186.21,18.63,3.7
+ORD-10246,2025-07-06,West,Clothing,Online,16,61.88,0.05,1177.25,307.57,4.3
+ORD-10247,2024-10-30,North,Electronics,Distributor,3,372.17,0.1,1232.37,298.2,3.9
+ORD-10248,2025-07-28,Central,Books,Retail Store,12,23.83,0.15,342.17,48.1,4.1
+ORD-10249,2024-01-31,East,Furniture,Online,19,299.75,0.0,5753.76,939.59,3.3
+ORD-10250,2024-05-11,South,Electronics,Online,13,324.15,0.0,4403.0,1159.37,4.4
+ORD-10251,2024-12-26,North,Clothing,Retail Store,8,66.59,0.05,598.4,59.86,3.0
+ORD-10252,2024-05-17,North,Electronics,Online,4,571.63,0.0,2393.8,417.64,2.9
+ORD-10253,2024-08-28,Central,Electronics,Retail Store,1,538.87,0.05,583.16,77.88,3.9
+ORD-10254,2025-04-27,East,Clothing,Retail Store,3,51.98,0.2,181.68,32.85,3.9
+ORD-10255,2024-04-15,Central,Furniture,Online,19,219.6,0.05,4322.43,1112.38,4.2
+ORD-10256,2025-05-09,Central,Books,Retail Store,3,25.28,0.05,88.67,17.57,3.6
+ORD-10257,2024-03-16,North,Furniture,Online,1,378.67,0.2,388.4,1.69,5.0
+ORD-10258,2024-05-07,South,Groceries,Distributor,16,15.29,0.0,255.28,47.5,4.1
+ORD-10259,2025-03-04,Central,Clothing,Distributor,8,65.12,0.2,597.32,20.29,4.1
+ORD-10260,2025-08-02,East,Groceries,Online,7,14.66,0.05,122.97,30.7,4.1
+ORD-10261,2024-05-04,East,Clothing,Retail Store,14,57.11,0.05,833.49,71.22,4.6
+ORD-10262,2024-08-06,,Clothing,Retail Store,10,46.3,0.2,497.57,-4.01,4.3
+ORD-10263,2025-11-06,West,Books,Distributor,18,15.16,0.05,335.96,70.54,4.3
+ORD-10264,2025-12-23,Central,Furniture,Online,9,251.89,0.05,2827.55,437.49,4.4
+ORD-10265,2025-02-28,Central,Electronics,Retail Store,14,540.89,0.0,8672.02,2293.23,2.9
+ORD-10266,2024-11-22,West,Groceries,Distributor,17,11.81,0.1,223.18,10.36,2.9
+ORD-10267,2024-09-10,East,Groceries,Online,9,12.54,0.05,122.64,28.36,4.0
+ORD-10268,2025-03-23,South,Electronics,Retail Store,6,463.13,0.0,3204.16,282.65,3.9
+ORD-10269,2025-03-07,North,Clothing,Online,19,49.74,0.1,1084.55,39.23,4.3
+ORD-10270,2024-08-03,West,Books,Retail Store,5,15.96,0.1,85.68,11.27,4.0
+ORD-10271,2024-01-17,North,Groceries,Online,1,15.57,0.0,15.66,2.02,4.3
+ORD-10272,2024-04-20,West,Books,Distributor,11,18.42,0.0,210.25,44.28,3.3
+ORD-10273,2025-11-30,East,Clothing,Online,19,64.54,0.05,1519.81,92.22,4.0
+ORD-10274,2024-11-01,West,Groceries,Online,2,18.71,0.0,41.33,3.63,3.2
+ORD-10275,2024-12-18,Central,Furniture,Retail Store,17,237.18,0.0,4518.12,1084.23,4.2
+ORD-10276,2024-12-06,East,Books,Retail Store,16,24.96,0.05,445.86,45.14,2.9
+ORD-10277,2025-07-25,East,Furniture,Retail Store,18,372.45,0.0,8015.07,1798.68,4.2
+ORD-10278,2024-02-17,East,Groceries,Retail Store,9,17.96,0.0,164.24,40.24,3.1
+ORD-10279,2024-03-01,South,Clothing,Online,5,64.73,0.1,330.3,14.22,3.8
+ORD-10280,2024-07-20,North,Clothing,Retail Store,10,64.33,0.0,687.58,171.45,4.5
+ORD-10281,2024-12-21,North,Groceries,Online,3,16.25,0.2,54.68,2.14,4.1
+ORD-10282,2025-05-04,West,Clothing,Online,17,66.86,0.2,1326.96,87.18,3.0
+ORD-10283,2024-12-24,Central,Books,Distributor,13,14.2,0.05,207.23,15.35,3.6
+ORD-10284,2024-11-18,North,Clothing,Retail Store,10,76.49,0.2,849.25,139.7,3.1
+ORD-10285,2025-11-15,South,Clothing,Online,10,63.08,0.15,778.56,99.94,3.0
+ORD-10286,2024-04-27,West,Furniture,Online,14,350.66,0.0,5105.95,975.37,4.1
+ORD-10287,2025-02-21,West,Clothing,Distributor,10,55.58,0.1,635.17,154.4,4.3
+ORD-10288,2025-01-30,West,Clothing,Online,16,42.45,0.0,771.08,118.43,4.3
+ORD-10289,2024-12-11,West,Electronics,Online,18,452.63,0.1,9109.95,2058.59,4.4
+ORD-10290,2025-08-12,North,Electronics,Online,19,451.94,0.05,10318.94,2201.35,4.0
+ORD-10291,2024-07-13,South,Groceries,Online,12,14.43,0.0,184.66,52.49,3.8
+ORD-10292,2025-11-27,East,Groceries,Online,15,13.56,0.0,251.88,70.45,3.4
+ORD-10293,2024-08-30,North,Groceries,Distributor,6,12.75,0.2,82.84,16.4,3.7
+ORD-10294,2025-02-01,South,Electronics,Online,1,457.44,0.0,519.63,56.62,3.2
+ORD-10295,2025-01-15,South,Furniture,Retail Store,8,277.55,0.0,2509.36,640.2,3.5
+ORD-10296,2025-09-12,Central,Electronics,Retail Store,17,576.88,0.0,11889.26,3055.41,4.1
+ORD-10297,2024-11-16,South,Groceries,Retail Store,3,12.06,0.05,40.14,7.9,3.9
+ORD-10298,2024-07-26,Central,Books,Retail Store,11,17.84,0.15,210.15,13.94,5.0
+ORD-10299,2024-01-16,West,Electronics,Retail Store,4,394.37,0.1,1585.58,384.24,3.2
+ORD-10300,2024-09-22,West,Groceries,Retail Store,9,15.39,0.05,151.08,15.1,3.9
+ORD-10301,2025-08-26,Central,Electronics,Retail Store,3,449.81,0.0,1628.1,309.19,3.1
+ORD-10302,2024-01-08,Central,Furniture,Retail Store,14,325.87,0.0,4573.12,890.51,3.8
+ORD-10303,2025-10-16,South,Electronics,Retail Store,16,571.5,0.05,11192.01,1014.02,3.8
+ORD-10304,2025-01-31,East,Furniture,Retail Store,15,261.34,0.15,4451.73,729.89,4.5
+ORD-10305,2024-04-12,East,Groceries,Online,14,16.73,0.1,242.4,12.01,3.7
+ORD-10306,2024-08-08,Central,Books,Retail Store,5,14.3,0.05,76.89,15.95,3.9
+ORD-10307,2025-02-08,North,Electronics,Retail Store,11,385.84,0.05,4831.46,1167.74,3.7
+ORD-10308,2024-08-18,East,Clothing,Online,2,58.69,0.05,126.63,16.7,3.2
+ORD-10309,2024-03-20,South,Groceries,Distributor,8,10.78,0.05,88.57,18.69,3.6
+ORD-10310,2025-05-01,South,Books,Online,10,21.41,0.05,249.73,22.35,3.8
+ORD-10311,2025-05-05,West,Clothing,Online,13,66.42,0.1,1008.36,217.92,4.0
+ORD-10312,2024-03-27,South,Furniture,Distributor,2,344.41,0.05,709.11,187.52,4.3
+ORD-10313,2024-07-24,West,Clothing,Online,16,60.6,0.2,1037.67,14.1,3.9
+ORD-10314,2024-06-27,Central,Furniture,Online,9,318.71,0.05,3043.24,630.59,3.8
+ORD-10315,2025-04-26,West,Books,Online,17,18.75,0.0,371.26,71.02,3.0
+ORD-10316,2025-06-17,North,Furniture,Distributor,11,217.43,0.0,2828.3,556.98,4.3
+ORD-10317,2025-06-14,North,Groceries,Online,11,11.4,0.05,148.16,31.18,3.6
+ORD-10318,2025-11-16,East,Electronics,Retail Store,14,491.85,0.05,8501.26,1381.65,4.4
+ORD-10319,2025-07-15,East,Clothing,Retail Store,16,77.84,0.05,1484.72,277.75,4.8
+ORD-10320,2024-08-22,West,Books,Retail Store,3,14.19,0.1,45.98,3.72,3.9
+ORD-10321,2024-03-19,East,Clothing,Distributor,10,62.07,0.0,637.28,104.05,3.4
+ORD-10322,2025-03-24,North,Clothing,Retail Store,1,69.04,0.1,79.63,17.55,4.0
+ORD-10323,2025-10-30,Central,Books,Online,10,23.92,0.1,293.92,15.92,4.2
+ORD-10324,2025-12-12,Central,Books,Distributor,16,20.54,0.05,408.66,76.2,3.8
+ORD-10325,2024-06-17,West,Furniture,Retail Store,17,321.58,0.05,5781.39,552.37,3.7
+ORD-10326,2024-06-21,West,Clothing,Online,6,67.08,0.0,426.19,113.47,4.3
+ORD-10327,2024-01-28,Central,Clothing,Online,8,72.92,0.05,588.75,107.38,4.3
+ORD-10328,2024-04-13,East,Clothing,Retail Store,11,46.4,0.1,528.4,62.71,3.8
+ORD-10329,2025-02-09,North,Furniture,Online,8,376.71,0.2,3431.67,119.98,3.0
+ORD-10330,2025-02-03,West,Electronics,Retail Store,4,322.02,0.05,1464.09,221.23,4.3
+ORD-10331,2024-09-27,East,Books,Online,6,24.03,0.0,157.51,45.78,3.5
+ORD-10332,2024-08-14,,Books,Retail Store,8,14.92,0.1,128.6,18.26,4.1
+ORD-10333,2025-08-28,West,Groceries,Online,10,12.25,0.1,147.88,19.71,4.1
+ORD-10334,2024-12-01,East,Books,Retail Store,18,14.05,0.0,281.91,68.84,2.9
+ORD-10335,2025-08-13,South,Groceries,Online,11,14.51,0.15,191.86,16.96,4.0
+ORD-10336,2025-12-04,East,Groceries,Online,8,13.51,0.0,134.1,23.34,4.3
+ORD-10337,2024-08-19,West,Groceries,Online,13,11.99,0.0,168.2,25.92,4.4
+ORD-10338,2024-05-27,West,Clothing,Online,15,58.24,0.0,917.58,103.87,
+ORD-10339,2025-11-26,East,Clothing,Retail Store,9,56.49,0.0,629.42,149.2,2.8
+ORD-10340,2025-04-08,East,Electronics,Retail Store,10,522.27,0.15,6050.82,1192.42,4.8
+ORD-10341,2024-07-31,Central,Clothing,Online,5,74.15,0.05,397.67,101.1,4.2
+ORD-10342,2025-03-29,South,Furniture,Distributor,17,327.46,0.0,6430.44,1760.5,3.3
+ORD-10343,2025-01-10,North,Furniture,Online,17,232.39,0.05,4457.99,688.28,3.5
+ORD-10344,2025-10-23,West,Clothing,Online,4,52.63,0.0,258.18,36.79,4.1
+ORD-10345,2024-07-05,Central,Clothing,Retail Store,7,74.88,0.0,557.55,122.85,4.4
+ORD-10346,2025-12-24,West,Electronics,Retail Store,6,338.96,0.0,2537.32,735.91,3.7
+ORD-10347,2025-11-14,East,Groceries,Retail Store,18,14.16,0.1,314.5,59.74,4.5
+ORD-10348,2024-05-11,South,Books,Online,2,25.31,0.0,52.89,9.99,2.9
+ORD-10349,2024-04-30,East,Electronics,Online,4,571.68,0.1,2380.69,432.19,3.4
+ORD-10350,2025-01-24,North,Electronics,Retail Store,6,426.02,0.0,2896.64,724.04,2.8
+ORD-10351,2024-02-02,East,Furniture,Online,11,330.13,0.1,3671.23,852.6,3.5
+ORD-10352,2024-08-06,South,Groceries,Online,5,14.61,0.15,78.5,13.57,4.9
+ORD-10353,2024-11-13,South,Groceries,Distributor,11,17.28,0.0,210.72,36.94,5.0
+ORD-10354,2025-12-08,East,Electronics,Retail Store,15,323.53,0.0,6027.96,845.08,
+ORD-10355,2025-12-25,Central,Groceries,Online,16,11.8,0.2,235.61,21.2,3.6
+ORD-10356,2024-04-20,South,Electronics,Online,2,480.83,0.05,997.89,126.93,3.9
+ORD-10357,2025-10-12,Central,Furniture,Retail Store,3,251.86,0.1,923.77,219.31,4.3
+ORD-10358,2024-03-07,East,Books,Online,2,21.99,0.0,44.97,8.62,3.1
+ORD-10359,2025-06-30,Central,Electronics,Online,18,409.83,0.0,8756.33,1609.87,3.7
+ORD-10360,2025-09-09,South,Electronics,Online,13,554.39,0.05,8729.93,1148.89,4.9
+ORD-10361,2025-10-12,Central,Clothing,Retail Store,11,71.49,0.15,961.44,140.05,3.4
+ORD-10362,2024-06-12,West,Clothing,Retail Store,16,59.74,0.0,1009.2,196.2,3.6
+ORD-10363,2025-10-14,West,Books,Online,12,23.27,0.1,341.59,19.95,4.0
+ORD-10364,2024-03-25,East,Books,Online,5,17.25,0.1,88.73,19.63,4.2
+ORD-10365,2025-01-13,East,Electronics,Retail Store,10,448.45,0.0,5065.03,805.25,3.6
+ORD-10366,2024-12-08,East,Electronics,Retail Store,14,368.32,0.0,5760.42,1009.04,4.0
+ORD-10367,2024-08-18,Central,Groceries,Retail Store,1,18.25,0.0,19.69,2.47,4.4
+ORD-10368,2024-01-17,West,Furniture,Online,12,358.15,0.05,4321.35,763.79,5.0
+ORD-10369,2025-07-17,North,Books,Retail Store,10,24.83,0.1,296.17,54.63,3.9
+ORD-10370,2024-09-01,West,Groceries,Distributor,2,18.4,0.05,39.88,9.92,4.0
+ORD-10371,2025-04-28,Central,Electronics,Retail Store,6,574.09,0.0,4014.3,366.72,4.9
+ORD-10372,2024-10-26,West,Groceries,Online,9,12.56,0.1,124.61,30.42,3.7
+ORD-10373,2024-09-29,East,Electronics,Retail Store,7,566.59,0.05,4335.58,909.78,3.2
+ORD-10374,2025-10-08,South,Clothing,Online,6,62.56,0.05,458.4,53.88,4.2
+ORD-10375,2024-03-09,West,Clothing,Online,13,57.21,0.05,761.05,76.09,4.6
+ORD-10376,2025-06-21,West,Clothing,Online,8,62.17,0.0,588.83,85.46,4.2
+ORD-10377,2025-06-29,South,Groceries,Distributor,10,13.58,0.1,161.15,35.88,3.9
+ORD-10378,2024-10-04,East,Groceries,Online,16,13.1,0.0,229.48,33.07,3.1
+ORD-10379,2024-07-10,South,Books,Distributor,2,16.9,0.0,36.01,6.55,4.0
+ORD-10380,2024-01-04,North,Books,Retail Store,7,14.99,0.0,105.04,24.71,4.7
+ORD-10381,2025-11-14,North,Clothing,Retail Store,2,59.88,0.05,147.77,36.48,3.3
+ORD-10382,2025-11-22,North,Electronics,Online,18,554.7,0.1,12347.39,2159.38,3.9
+ORD-10383,2024-06-24,East,Groceries,Retail Store,4,16.17,0.0,68.56,16.84,3.8
+ORD-10384,2024-01-24,East,Books,Online,16,20.25,0.15,326.55,14.08,3.6
+ORD-10385,2024-03-30,East,Furniture,Online,4,287.15,0.15,1183.61,234.39,4.1
+ORD-10386,2024-02-19,Central,Clothing,Online,7,58.72,0.0,417.94,58.79,4.3
+ORD-10387,2025-08-29,South,Clothing,Online,12,49.53,0.1,717.71,41.8,4.3
+ORD-10388,2025-10-13,South,Electronics,Retail Store,16,537.19,0.0,10511.26,3098.44,3.4
+ORD-10389,2024-04-21,South,Groceries,Online,4,12.29,0.2,51.03,1.24,3.0
+ORD-10390,2025-06-29,South,Furniture,Online,5,338.99,0.0,2011.3,221.37,4.2
+ORD-10391,2024-05-10,East,Groceries,Distributor,17,17.34,0.0,307.9,67.04,3.7
+ORD-10392,2024-09-25,South,Groceries,Online,7,15.67,0.05,119.76,14.99,5.0
+ORD-10393,2025-03-13,South,Groceries,Online,4,18.27,0.0,84.02,9.19,5.0
+ORD-10394,2025-06-09,West,Clothing,Online,15,52.48,0.1,928.73,150.68,5.0
+ORD-10395,2025-09-30,Central,Furniture,Online,2,368.69,0.05,898.49,199.44,3.4
+ORD-10396,2024-02-02,South,Groceries,Retail Store,17,17.06,0.0,293.2,74.62,4.3
+ORD-10397,2024-05-23,North,Groceries,Online,17,17.69,0.05,315.46,28.14,4.5
+ORD-10398,2024-07-23,South,Clothing,Online,17,65.92,0.15,1198.93,152.88,4.5
+ORD-10399,2024-08-14,East,Books,Retail Store,6,24.16,0.1,156.18,32.64,3.8
+ORD-10400,2025-12-29,Central,Electronics,Online,3,583.14,0.05,2185.58,197.66,4.8
+ORD-10401,2025-07-21,North,Books,Distributor,9,19.04,0.0,204.63,25.72,4.0
+ORD-10402,2024-08-21,North,Electronics,Distributor,7,534.76,0.0,4042.02,325.51,4.1
+ORD-10403,2025-12-10,East,Electronics,Online,19,516.04,0.15,12185.44,1467.36,3.1
+ORD-10404,2024-12-30,Central,Clothing,Online,13,58.3,0.1,852.38,62.08,4.4
+ORD-10405,2024-12-31,East,Electronics,Online,18,565.28,0.05,11446.92,2453.46,3.8
+ORD-10406,2024-11-12,Central,Electronics,Online,15,421.5,0.15,7006.72,1518.27,4.3
+ORD-10407,2024-04-15,West,Electronics,Online,14,467.68,0.0,6782.96,854.15,4.1
+ORD-10408,2025-11-13,North,Clothing,Retail Store,3,45.81,0.1,169.53,29.3,4.1
+ORD-10409,2024-01-11,East,Groceries,Online,2,12.53,0.0,25.15,3.18,
+ORD-10410,2024-05-07,West,Electronics,Online,1,541.99,0.0,565.56,47.49,4.5
+ORD-10411,2024-06-16,East,Groceries,Online,12,14.07,0.05,178.5,39.61,3.9
+ORD-10412,2024-07-22,North,Groceries,Distributor,4,14.05,0.0,60.11,10.55,3.1
+ORD-10413,2024-04-06,North,Electronics,Distributor,19,381.41,0.2,7485.04,1409.38,4.3
+ORD-10414,2024-01-14,West,Electronics,Online,3,447.73,0.0,1349.17,266.52,3.5
+ORD-10415,2025-05-09,East,Books,Retail Store,18,23.67,0.15,498.14,19.75,3.2
+ORD-10416,2025-12-08,East,Groceries,Online,13,18.56,0.1,299.7,38.65,3.4
+ORD-10417,2024-03-29,South,Clothing,Retail Store,3,44.52,0.1,137.59,10.27,4.2
+ORD-10418,2024-08-04,South,Groceries,Retail Store,2,15.67,0.2,33.66,5.83,3.9
+ORD-10419,2025-01-04,West,Electronics,Distributor,8,441.16,0.05,3975.27,822.88,2.7
+ORD-10420,2025-11-08,North,Furniture,Online,7,320.57,0.0,2764.26,428.66,3.8
+ORD-10421,2025-05-21,East,Groceries,Online,6,14.53,0.0,102.29,20.06,4.7
+ORD-10422,2025-07-13,South,Furniture,Distributor,11,281.76,0.0,3692.7,839.3,3.7
+ORD-10423,2025-02-28,West,Groceries,Online,3,14.75,0.15,50.68,8.98,3.9
+ORD-10424,2024-10-31,West,Clothing,Online,3,62.95,0.05,208.51,15.14,4.6
+ORD-10425,2024-05-25,East,Groceries,Retail Store,14,15.01,0.0,220.58,18.74,4.5
+ORD-10426,2025-09-22,South,Clothing,Retail Store,19,59.0,0.0,1362.86,143.35,4.6
+ORD-10427,2025-08-10,South,Furniture,Retail Store,6,357.21,0.05,2574.11,365.26,2.3
+ORD-10428,2024-01-19,South,Electronics,Retail Store,18,516.32,0.1,9351.05,1240.65,5.0
+ORD-10429,2025-06-06,South,Electronics,Retail Store,7,407.17,0.0,3359.71,369.64,4.4
+ORD-10430,2024-03-02,West,Groceries,Online,7,17.71,0.1,126.56,15.24,5.0
+ORD-10431,2025-06-23,North,Electronics,Retail Store,2,545.49,0.1,1292.36,164.33,3.5
+ORD-10432,2025-08-25,North,Electronics,Retail Store,9,356.44,0.1,3869.33,208.94,2.9
+ORD-10433,2024-04-05,East,Electronics,Distributor,10,472.32,0.0,4876.87,1373.64,4.0
+ORD-10434,2024-11-12,South,Electronics,Online,13,392.03,0.1,5647.92,913.9,3.8
+ORD-10435,2024-03-31,Central,Groceries,Online,4,17.15,0.0,70.71,11.7,
+ORD-10436,2025-02-18,West,Furniture,Retail Store,4,252.98,0.0,1155.39,221.28,4.6
+ORD-10437,2025-11-08,West,Books,Online,9,22.06,0.1,244.57,24.24,
+ORD-10438,2024-02-29,East,Electronics,Online,2,383.88,0.1,783.27,170.72,3.9
+ORD-10439,2024-10-17,East,Groceries,Retail Store,3,15.1,0.0,49.8,10.28,4.3
+ORD-10440,2025-12-11,East,Clothing,Retail Store,12,76.15,0.15,1135.99,129.36,3.8
+ORD-10441,2024-08-07,North,Furniture,Online,19,278.64,0.0,5691.22,1595.79,3.8
+ORD-10442,2024-04-06,East,Books,Online,11,24.51,0.05,278.47,66.65,4.6
+ORD-10443,2024-12-22,Central,Books,Online,3,25.84,0.2,86.97,13.81,4.8
+ORD-10444,2025-01-06,South,Books,Retail Store,19,24.5,0.05,524.64,54.9,4.7
+ORD-10445,2025-04-28,North,Electronics,Online,10,359.78,0.15,4192.92,162.21,3.9
+ORD-10446,2024-08-17,East,Electronics,Online,14,536.31,0.05,8097.18,1674.67,2.7
+ORD-10447,2025-11-28,South,Groceries,Online,4,10.79,0.1,53.46,7.12,3.9
+ORD-10448,2025-01-15,West,Furniture,Online,11,280.79,0.1,3490.64,629.77,3.5
+ORD-10449,2024-07-28,Central,Groceries,Online,2,18.34,0.1,39.31,7.76,3.9
+ORD-10450,2025-12-02,Central,Clothing,Online,12,66.8,0.0,994.04,144.1,3.6
+ORD-10451,2025-11-06,South,Clothing,Retail Store,4,61.18,0.1,301.29,27.91,4.0
+ORD-10452,2024-12-30,Central,Groceries,Online,18,13.99,0.0,283.21,53.24,3.4
+ORD-10453,2024-01-19,North,Groceries,Online,2,17.81,0.2,35.84,1.44,3.2
+ORD-10454,2025-03-11,South,Electronics,Online,13,506.58,0.0,7566.61,1716.14,4.7
+ORD-10455,2025-02-09,South,Electronics,Online,3,441.47,0.0,1508.1,368.4,3.4
+ORD-10456,2024-04-18,Central,Clothing,Online,14,74.13,0.15,1076.21,117.14,4.0
+ORD-10457,2025-04-07,West,Clothing,Online,10,50.28,0.0,582.35,139.32,4.6
+ORD-10458,2025-09-05,South,Furniture,Online,19,240.67,0.0,5532.69,1063.92,4.5
+ORD-10459,2024-03-18,North,Clothing,Online,13,65.14,0.1,869.15,162.38,4.5
+ORD-10460,2025-06-12,West,Groceries,Retail Store,8,19.25,0.0,181.85,23.55,4.2
+ORD-10461,2024-04-12,West,Groceries,Online,2,12.73,0.0,26.35,6.39,4.4
+ORD-10462,2025-06-30,Central,Clothing,Retail Store,12,50.99,0.05,726.29,154.21,4.8
+ORD-10463,2024-11-01,East,Furniture,Retail Store,9,235.11,0.0,2337.01,324.03,4.3
+ORD-10464,2024-01-05,North,Furniture,Online,1,364.9,0.0,365.4,73.93,2.9
+ORD-10465,2025-12-06,South,Clothing,Online,12,50.15,0.0,747.1,200.35,3.7
+ORD-10466,2024-05-01,West,Furniture,Online,4,300.57,0.0,1252.1,168.9,4.4
+ORD-10467,2025-03-11,South,Clothing,Online,5,77.67,0.0,446.2,107.94,3.6
+ORD-10468,2024-05-12,North,Groceries,Retail Store,1,10.61,0.0,11.09,3.21,5.0
+ORD-10469,2025-11-12,Central,Electronics,Online,8,465.25,0.1,4590.04,1012.44,4.0
+ORD-10470,2025-06-22,East,Electronics,Retail Store,5,453.32,0.1,2684.21,317.63,4.1
+ORD-10471,2025-08-10,South,Electronics,Online,2,533.01,0.0,1280.32,273.46,4.7
+ORD-10472,2024-11-11,East,Books,Retail Store,9,18.26,0.0,182.07,54.29,3.9
+ORD-10473,2024-12-07,West,Clothing,Retail Store,5,56.77,0.15,317.0,41.23,4.1
+ORD-10474,2025-04-08,North,Electronics,Retail Store,3,360.34,0.05,1252.43,100.58,4.5
+ORD-10475,2025-07-26,East,Books,Distributor,9,22.89,0.05,246.37,16.01,3.1
+ORD-10476,2025-09-10,South,Clothing,Distributor,2,70.25,0.05,170.24,38.96,3.8
+ORD-10477,2024-01-14,North,Clothing,Online,19,46.92,0.0,895.45,155.09,4.5
+ORD-10478,2025-04-29,North,Books,Online,9,18.72,0.15,196.41,11.65,4.0
+ORD-10479,2024-03-20,East,Electronics,Online,19,556.08,0.2,10851.37,612.97,4.9
+ORD-10480,2024-07-29,East,Electronics,Online,17,315.73,0.2,5753.42,843.58,3.1
+ORD-10481,2025-08-28,East,Clothing,Retail Store,19,52.76,0.0,1210.14,220.67,3.0
+ORD-10482,2024-07-01,West,Electronics,Online,11,464.86,0.0,5432.18,1472.5,4.5
+ORD-10483,2025-08-04,East,Groceries,Online,9,13.51,0.0,145.78,35.23,4.5
+ORD-10484,2024-12-03,East,Electronics,Retail Store,14,388.45,0.0,6065.94,1785.1,3.9
+ORD-10485,2024-06-18,Central,Electronics,Online,2,439.21,0.0,929.26,255.98,4.2
+ORD-10486,2024-08-31,West,Electronics,Retail Store,16,364.01,0.1,6308.84,542.56,4.4
+ORD-10487,2025-01-22,Central,Clothing,Online,7,61.07,0.0,484.15,108.93,3.5
+ORD-10488,2025-07-12,South,Electronics,Retail Store,1,505.81,0.2,602.47,-9.33,3.6
+ORD-10489,2025-03-18,West,Electronics,Retail Store,5,470.33,0.0,2707.62,806.99,4.1
+ORD-10490,2025-11-12,West,Books,Online,5,15.12,0.0,93.23,12.81,4.5
+ORD-10491,2025-09-25,East,Furniture,Retail Store,1,361.99,0.15,440.46,66.62,3.3
+ORD-10492,2025-07-03,North,Furniture,Online,13,241.5,0.1,3729.77,808.67,3.9
+ORD-10493,2025-03-16,East,Electronics,Retail Store,2,521.5,0.0,1200.16,138.38,3.9
+ORD-10494,2024-07-30,Central,Furniture,Retail Store,17,274.9,0.05,5010.99,1210.32,4.3
+ORD-10495,2024-10-28,West,Furniture,Online,9,350.9,0.0,3483.64,288.08,4.0
+ORD-10496,2024-03-27,North,Clothing,Retail Store,14,49.43,0.0,712.4,126.26,3.7
+ORD-10497,2024-09-30,South,Electronics,Distributor,7,365.4,0.05,2796.94,444.29,4.7
+ORD-10498,2025-11-07,East,Books,Retail Store,3,19.96,0.0,73.74,11.97,3.7
+ORD-10499,2024-11-06,Central,Books,Retail Store,4,14.4,0.1,63.72,10.13,3.8
+ORD-10500,2024-03-24,East,Electronics,Retail Store,13,375.83,0.0,5024.67,1413.27,3.0
+ORD-10501,2025-04-20,Central,Electronics,Online,14,510.48,0.1,8309.29,847.03,3.6
+ORD-10502,2025-12-03,West,Electronics,Retail Store,6,541.09,0.1,4027.04,634.01,4.3
+ORD-10503,2025-09-25,South,Clothing,Retail Store,7,44.91,0.0,382.52,104.44,4.2
+ORD-10504,2024-07-19,North,Electronics,Online,18,553.16,0.0,10638.86,2660.34,4.4
+ORD-10505,2024-11-27,Central,Books,Online,17,23.57,0.05,446.11,28.53,4.3
+ORD-10506,2025-01-22,East,Groceries,Online,8,18.33,0.1,166.07,39.43,5.0
+ORD-10507,2024-06-29,Central,Groceries,Online,5,16.79,0.1,89.12,3.59,3.6
+ORD-10508,2024-07-15,Central,Clothing,Online,6,66.27,0.1,424.31,67.69,3.0
+ORD-10509,2024-06-21,East,Books,Online,11,20.3,0.05,236.45,42.93,3.4
+ORD-10510,2025-12-27,North,Electronics,Retail Store,11,491.25,0.0,6747.29,1707.1,3.6
+ORD-10511,2025-06-28,Central,Clothing,Online,4,75.09,0.05,356.32,31.23,3.4
+ORD-10512,2025-09-05,East,Furniture,Online,2,228.09,0.0,551.95,65.94,4.1
+ORD-10513,2025-08-19,North,Books,Retail Store,10,17.79,0.1,214.21,41.87,4.8
+ORD-10514,2025-12-01,East,Clothing,Online,16,44.61,0.0,884.87,99.89,4.9
+ORD-10515,2024-03-17,North,Groceries,Online,3,19.0,0.0,58.48,10.72,4.3
+ORD-10516,2025-10-05,South,Electronics,Retail Store,8,435.22,0.05,4248.46,917.51,5.0
+ORD-10517,2024-02-18,South,Books,Distributor,4,22.1,0.05,89.85,17.81,3.8
+ORD-10518,2024-12-13,East,Clothing,Retail Store,5,72.28,0.1,404.35,30.87,3.0
+ORD-10519,2025-03-09,East,Clothing,Online,12,77.68,0.05,1070.39,130.45,4.6
+ORD-10520,2024-09-18,Central,Books,Online,6,15.94,0.2,104.19,20.13,2.9
+ORD-10521,2024-04-16,South,Furniture,Distributor,6,353.91,0.15,2200.54,228.21,3.5
+ORD-10522,2024-05-20,,Furniture,Retail Store,19,369.74,0.15,7361.88,108.81,4.3
+ORD-10523,2025-08-25,Central,Clothing,Retail Store,4,43.76,0.1,211.13,16.53,3.9
+ORD-10524,2024-08-20,West,Electronics,Retail Store,4,518.6,0.1,2239.22,235.87,3.9
+ORD-10525,2024-08-14,South,Furniture,Online,18,273.85,0.1,5310.81,1327.11,3.3
+ORD-10526,2025-11-05,West,Electronics,Online,11,490.12,0.05,6635.75,806.86,4.0
+ORD-10527,2024-04-15,South,Electronics,Retail Store,1,453.79,0.0,470.11,40.34,4.6
+ORD-10528,2025-10-30,East,Books,Distributor,9,17.12,0.05,189.33,31.78,4.0
+ORD-10529,2025-11-03,West,Clothing,Online,11,46.87,0.0,634.22,62.4,3.5
+ORD-10530,2025-03-12,South,Furniture,Retail Store,5,231.05,0.0,1327.75,186.28,3.3
+ORD-10531,2024-04-30,North,Clothing,Online,11,45.72,0.15,523.59,116.93,3.5
+ORD-10532,2024-04-23,Central,Clothing,Distributor,13,64.96,0.0,877.16,206.15,4.2
+ORD-10533,2024-07-26,West,Clothing,Online,5,54.65,0.05,292.62,19.36,4.2
+ORD-10534,2025-02-25,North,Books,Retail Store,16,16.6,0.1,303.89,39.11,3.5
+ORD-10535,2024-04-22,South,Books,Online,9,22.3,0.0,208.4,24.54,
+ORD-10536,2024-11-28,South,Furniture,Retail Store,19,333.63,0.15,7059.7,226.25,4.3
+ORD-10537,2024-03-25,Central,Furniture,Retail Store,2,307.05,0.0,631.77,132.14,3.5
+ORD-10538,2025-01-29,Central,Clothing,Online,7,75.66,0.15,601.08,69.87,4.4
+ORD-10539,2024-01-16,West,Clothing,Retail Store,14,55.87,0.1,786.2,152.08,3.5
+ORD-10540,2025-06-01,East,Clothing,Distributor,18,72.09,0.0,1527.37,422.02,3.4
+ORD-10541,2024-02-10,North,Groceries,Distributor,5,11.18,0.0,56.67,7.61,4.1
+ORD-10542,2024-05-22,South,Clothing,Online,19,68.63,0.0,1367.38,387.05,5.0
+ORD-10543,2024-05-07,North,Furniture,Retail Store,4,387.92,0.0,1619.17,314.05,4.4
+ORD-10544,2025-08-29,West,Furniture,Retail Store,8,362.39,0.0,3500.79,479.41,4.1
+ORD-10545,2024-02-08,North,Furniture,Retail Store,6,314.34,0.2,1910.58,317.3,4.2
+ORD-10546,2024-11-09,West,Electronics,Online,9,484.23,0.0,4825.22,423.73,2.9
+ORD-10547,2025-03-07,Central,Electronics,Retail Store,18,410.39,0.15,8477.36,1085.88,3.3
+ORD-10548,2025-01-11,South,Groceries,Online,14,16.62,0.0,262.64,62.71,2.5
+ORD-10549,2025-05-11,West,Furniture,Online,16,348.67,0.2,6526.34,271.46,5.0
+ORD-10550,2025-08-09,Central,Electronics,Online,5,584.52,0.0,3509.12,947.35,4.9
+ORD-10551,2024-10-14,East,Clothing,Online,18,59.73,0.05,1180.81,127.37,4.2
+ORD-10552,2025-08-27,East,Groceries,Online,9,11.05,0.05,120.02,28.78,4.1
+ORD-10553,2024-08-20,South,Furniture,Online,13,317.25,0.0,4451.93,433.08,3.1
+ORD-10554,2025-12-19,East,Groceries,Retail Store,14,11.57,0.15,201.81,8.11,3.9
+ORD-10555,2025-01-03,Central,Books,Retail Store,13,16.94,0.0,247.97,40.62,5.0
+ORD-10556,2025-06-21,West,Clothing,Online,12,53.84,0.05,764.9,185.79,4.1
+ORD-10557,2025-09-30,South,Groceries,Retail Store,10,17.08,0.05,208.12,18.07,3.7
+ORD-10558,2025-08-01,East,Electronics,Distributor,13,364.63,0.1,5678.49,1264.01,2.9
+ORD-10559,2025-09-13,West,Books,Distributor,18,15.99,0.0,349.03,45.56,4.8
+ORD-10560,2025-01-26,North,Furniture,Retail Store,8,218.09,0.0,1978.35,355.22,4.0
+ORD-10561,2024-02-01,West,Books,Distributor,10,24.48,0.0,247.4,38.99,2.9
+ORD-10562,2024-12-25,South,Clothing,Retail Store,4,66.97,0.0,300.81,31.88,3.4
+ORD-10563,2024-05-12,South,Electronics,Distributor,7,325.79,0.0,2383.62,685.88,3.2
+ORD-10564,2025-10-11,East,Electronics,Distributor,15,322.64,0.2,5915.25,451.92,3.9
+ORD-10565,2024-06-21,East,Groceries,Online,13,15.53,0.05,213.78,44.23,4.1
+ORD-10566,2024-06-15,Central,Clothing,Distributor,5,52.17,0.1,275.68,43.16,3.7
+ORD-10567,2024-07-01,South,Electronics,Retail Store,11,476.12,0.0,5563.76,1059.21,4.5
+ORD-10568,2025-04-14,South,Groceries,Retail Store,16,14.41,0.0,267.59,57.71,4.0
+ORD-10569,2025-02-20,South,Books,Distributor,3,25.08,0.05,85.96,21.72,4.6
+ORD-10570,2025-11-23,Central,Clothing,Online,2,52.36,0.0,129.54,30.29,3.8
+ORD-10571,2024-10-30,Central,Clothing,Online,8,66.45,0.0,586.76,115.68,5.0
+ORD-10572,2024-07-25,East,Electronics,Retail Store,13,329.59,0.05,4586.94,903.36,3.7
+ORD-10573,2024-02-05,West,Groceries,Retail Store,6,19.1,0.05,115.97,21.85,3.5
+ORD-10574,2024-01-06,Central,Furniture,Distributor,16,386.54,0.2,6195.23,466.42,3.4
+ORD-10575,2024-09-29,Central,Books,Distributor,17,22.87,0.0,425.01,92.42,3.9
+ORD-10576,2025-11-06,West,Furniture,Retail Store,11,293.74,0.05,3978.06,606.99,3.0
+ORD-10577,2025-01-17,East,Clothing,Distributor,8,49.92,0.0,451.61,111.4,4.2
+ORD-10578,2025-10-14,Central,Furniture,Online,1,356.25,0.0,435.8,127.76,2.9
+ORD-10579,2024-03-15,South,Electronics,Distributor,16,513.82,0.1,8429.46,2032.94,4.1
+ORD-10580,2024-03-09,South,Groceries,Online,18,12.5,0.0,230.24,59.99,3.2
+ORD-10581,2025-08-31,West,Clothing,Retail Store,9,58.24,0.05,633.3,118.67,3.8
+ORD-10582,2024-03-18,North,Clothing,Online,10,58.66,0.05,602.07,132.37,4.4
+ORD-10583,2024-02-07,East,Books,Retail Store,15,23.92,0.0,363.35,43.3,5.0
+ORD-10584,2024-10-21,Central,Books,Online,14,22.21,0.2,342.25,29.22,3.4
+ORD-10585,2025-11-06,North,Books,Online,3,21.72,0.05,80.22,8.95,3.9
+ORD-10586,2025-05-18,Central,Electronics,Retail Store,13,490.45,0.1,7474.16,229.97,3.6
+ORD-10587,2024-03-13,East,Clothing,Retail Store,18,51.74,0.05,954.28,255.44,3.5
+ORD-10588,2025-09-03,Central,Books,Online,15,18.46,0.2,334.84,56.94,3.6
+ORD-10589,2025-09-07,West,Furniture,Retail Store,10,218.22,0.0,2641.81,509.91,4.5
+ORD-10590,2025-08-07,North,Electronics,Online,10,527.47,0.05,6329.64,702.04,3.7
+ORD-10591,2025-10-20,West,Groceries,Online,5,14.4,0.1,88.22,16.1,5.0
+ORD-10592,2024-06-24,North,Clothing,Online,13,57.78,0.0,796.16,139.85,4.2
+ORD-10593,2025-12-16,South,Clothing,Retail Store,5,50.83,0.0,316.38,81.23,3.4
+ORD-10594,2024-08-22,Central,Books,Retail Store,7,16.51,0.2,124.83,24.95,3.8
+ORD-10595,2025-08-08,Central,Clothing,Retail Store,6,63.16,0.05,454.88,59.95,3.5
+ORD-10596,2025-02-26,North,Clothing,Retail Store,7,50.37,0.1,403.55,33.8,4.5
+ORD-10597,2025-07-23,South,Furniture,Retail Store,7,221.56,0.1,1853.14,164.6,3.0
+ORD-10598,2025-04-03,North,Clothing,Retail Store,2,69.63,0.15,161.1,4.11,3.2
+ORD-10599,2025-04-14,South,Electronics,Distributor,14,416.65,0.15,6769.99,620.74,3.6
+ORD-10600,2025-03-25,Central,Groceries,Online,9,13.92,0.05,144.54,8.5,4.4
+ORD-10601,2025-07-22,North,Groceries,Online,19,14.38,0.0,326.37,34.32,4.7
+ORD-10602,2025-06-23,West,Furniture,Online,4,356.71,0.0,1690.22,236.25,4.8
+ORD-10603,2024-04-08,Central,Furniture,Retail Store,13,267.75,0.1,3597.57,234.45,4.3
+ORD-10604,2025-08-26,Central,Books,Retail Store,4,23.1,0.15,111.48,18.51,4.0
+ORD-10605,2025-01-26,South,Electronics,Online,11,568.68,0.05,7093.11,554.92,4.5
+ORD-10606,2024-08-23,West,Clothing,Distributor,10,65.79,0.0,710.85,192.3,3.3
+ORD-10607,2025-01-10,East,Clothing,Distributor,9,57.54,0.0,584.37,75.18,2.9
+ORD-10608,2025-12-06,North,Groceries,Online,13,17.23,0.05,278.07,21.94,4.3
+ORD-10609,2025-09-18,South,Electronics,Online,16,438.63,0.15,8522.64,61.56,3.4
+ORD-10610,2025-08-31,West,Groceries,Online,7,14.23,0.0,120.35,28.56,4.0
+ORD-10611,2024-12-03,West,Furniture,Online,17,304.55,0.1,5774.87,499.27,4.1
+ORD-10612,2025-07-26,East,Clothing,Distributor,4,53.44,0.1,255.63,36.32,4.1
+ORD-10613,2024-10-08,West,Electronics,Retail Store,6,343.15,0.2,2257.03,10.28,4.6
+ORD-10614,2025-05-15,West,Clothing,Online,6,56.93,0.0,400.07,118.73,4.5
+ORD-10615,2025-04-11,South,Clothing,Online,19,46.46,0.2,1023.62,7.76,4.1
+ORD-10616,2024-07-01,South,Electronics,Online,3,425.82,0.1,1357.08,163.7,3.7
+ORD-10617,2024-07-13,Central,Electronics,Online,8,465.37,0.1,3970.31,863.0,4.1
+ORD-10618,2024-02-14,Central,Electronics,Online,9,566.29,0.0,5173.41,692.59,3.6
+ORD-10619,2024-04-12,North,Furniture,Retail Store,16,216.52,0.05,3585.33,407.77,3.9
+ORD-10620,2024-11-12,West,Electronics,Retail Store,10,482.79,0.1,5350.37,1112.18,5.0
+ORD-10621,2024-12-14,North,Books,Distributor,19,19.49,0.0,414.44,58.08,4.1
+ORD-10622,2024-04-30,Central,Clothing,Online,15,42.73,0.05,667.29,37.12,4.3
+ORD-10623,2024-10-31,East,Groceries,Retail Store,14,12.75,0.05,197.08,29.39,3.6
+ORD-10624,2025-03-17,West,Books,Online,15,15.42,0.05,266.23,15.38,4.6
+ORD-10625,2024-06-18,West,Electronics,Online,4,373.53,0.0,1580.59,442.81,4.5
+ORD-10626,2024-09-03,West,Groceries,Distributor,9,12.97,0.05,126.56,24.83,4.5
+ORD-10627,2024-09-25,South,Books,Retail Store,12,18.82,0.0,246.57,51.35,4.1
+ORD-10628,2025-01-03,Central,Clothing,Online,4,61.05,0.2,274.98,6.7,4.6
+ORD-10629,2024-09-24,East,Clothing,Online,3,42.04,0.2,137.65,18.44,4.8
+ORD-10630,2025-06-21,East,Clothing,Retail Store,3,47.83,0.0,169.88,38.9,4.2
+ORD-10631,2024-08-27,South,Electronics,Distributor,15,340.26,0.0,5521.65,515.18,3.9
+ORD-10632,2024-11-12,North,Clothing,Retail Store,13,61.79,0.0,890.2,243.72,4.5
+ORD-10633,2024-10-04,East,Books,Online,6,17.95,0.05,117.92,21.52,3.5
+ORD-10634,2024-05-13,South,Books,Online,15,20.58,0.15,322.76,57.88,3.6
+ORD-10635,2025-05-15,West,Electronics,Online,14,374.89,0.05,6147.17,693.65,4.0
+ORD-10636,2024-06-20,South,Groceries,Online,16,10.72,0.0,181.56,19.4,3.0
+ORD-10637,2024-08-04,Central,Furniture,Retail Store,18,379.45,0.0,7335.34,1720.42,4.5
+ORD-10638,2025-08-01,West,Books,Retail Store,17,15.3,0.0,311.59,79.35,3.4
+ORD-10639,2025-11-23,East,Electronics,Online,4,349.25,0.15,1728.07,155.4,3.7
+ORD-10640,2025-05-04,West,Books,Retail Store,15,15.76,0.1,275.99,9.72,3.9
+ORD-10641,2025-10-30,West,Groceries,Retail Store,8,19.33,0.05,190.02,44.66,
+ORD-10642,2025-09-15,West,Electronics,Retail Store,8,481.77,0.0,4676.47,586.15,3.8
+ORD-10643,2024-12-17,East,Electronics,Online,13,479.78,0.2,6986.88,381.39,4.0
+ORD-10644,2025-07-16,Central,Groceries,Online,12,19.38,0.0,277.32,60.51,4.0
+ORD-10645,2024-08-27,South,Electronics,Online,8,338.88,0.15,2932.94,79.16,3.7
+ORD-10646,2024-12-02,East,Clothing,Online,19,77.08,0.15,1633.04,34.03,3.5
+ORD-10647,2025-01-25,South,Books,Online,4,16.45,0.05,74.59,4.52,4.6
+ORD-10648,2025-12-02,East,Clothing,Online,2,64.43,0.15,159.8,33.02,2.7
+ORD-10649,2025-09-11,Central,Furniture,Online,1,285.62,0.0,346.17,51.41,3.9
+ORD-10650,2024-12-23,West,Clothing,Online,16,55.82,0.1,1002.31,175.75,3.7
+ORD-10651,2025-04-21,South,Electronics,Distributor,8,566.44,0.0,5270.22,1568.58,4.3
+ORD-10652,2024-05-27,Central,Books,Retail Store,9,15.79,0.05,149.26,30.19,3.1
+ORD-10653,2025-08-10,West,Furniture,Online,13,389.47,0.0,6080.93,1188.95,3.7
+ORD-10654,2025-02-07,East,Electronics,Distributor,9,417.36,0.0,4274.65,831.86,3.9
+ORD-10655,2025-01-23,North,Furniture,Online,11,326.78,0.0,4072.22,663.45,4.6
+ORD-10656,2025-07-13,East,Books,Online,2,25.61,0.0,61.03,12.94,4.2
+ORD-10657,2025-04-07,Central,Electronics,Retail Store,3,330.55,0.05,1148.55,305.44,3.3
+ORD-10658,2024-02-22,East,Books,Online,18,25.07,0.05,459.3,104.89,3.7
+ORD-10659,2024-07-29,North,Groceries,Online,9,15.61,0.0,150.59,26.1,4.5
+ORD-10660,2024-05-09,North,Groceries,Online,4,16.84,0.2,70.34,3.74,3.3
+ORD-10661,2025-06-20,Central,Books,Retail Store,8,15.79,0.2,149.51,26.07,4.0
+ORD-10662,2024-01-26,,Groceries,Retail Store,7,15.3,0.0,108.02,11.87,4.0
+ORD-10663,2024-05-27,West,Books,Online,6,22.08,0.05,139.15,33.66,3.8
+ORD-10664,2025-03-12,South,Electronics,Online,6,438.19,0.1,3021.71,260.22,5.0
+ORD-10665,2025-05-22,North,Groceries,Online,14,11.89,0.1,195.36,36.62,3.8
+ORD-10666,2025-01-02,East,Clothing,Retail Store,3,50.79,0.0,171.52,44.14,4.3
+ORD-10667,2025-09-20,West,Clothing,Online,6,72.76,0.1,530.45,71.58,3.5
+ORD-10668,2025-11-01,South,Books,Distributor,9,14.41,0.0,159.45,19.5,4.3
+ORD-10669,2024-04-06,West,Books,Retail Store,11,22.51,0.0,255.75,67.99,4.5
+ORD-10670,2025-11-26,East,Groceries,Online,17,19.49,0.1,410.19,45.47,3.6
+ORD-10671,2025-03-24,South,Clothing,Retail Store,18,42.27,0.1,877.59,88.24,4.0
+ORD-10672,2025-04-09,South,Clothing,Online,6,47.8,0.15,332.37,38.95,3.5
+ORD-10673,2024-03-10,South,Furniture,Online,11,331.35,0.0,3730.98,655.6,3.3
+ORD-10674,2025-03-29,South,Furniture,Online,1,220.8,0.0,255.05,58.73,4.6
+ORD-10675,2025-06-13,West,Furniture,Online,12,316.16,0.0,4481.24,493.76,3.7
+ORD-10676,2025-02-27,South,Electronics,Retail Store,3,499.68,0.0,1716.2,301.8,2.6
+ORD-10677,2024-03-02,West,Electronics,Distributor,2,473.8,0.0,967.4,267.17,5.0
+ORD-10678,2025-01-16,South,Groceries,Online,13,13.79,0.05,202.66,12.75,3.5
+ORD-10679,2025-11-14,South,Clothing,Online,4,67.1,0.05,331.18,51.54,3.9
+ORD-10680,2025-06-12,Central,Books,Retail Store,10,21.13,0.1,249.51,43.74,5.0
+ORD-10681,2024-04-10,Central,Clothing,Online,2,49.47,0.0,102.33,28.17,3.9
+ORD-10682,2025-12-01,East,Electronics,Online,15,467.05,0.0,8685.21,1829.39,3.9
+ORD-10683,2025-11-30,South,Electronics,Distributor,15,553.11,0.1,10282.73,2173.63,3.3
+ORD-10684,2024-05-03,West,Electronics,Retail Store,11,495.04,0.0,5674.82,732.01,3.0
+ORD-10685,2025-08-07,North,Books,Distributor,16,19.66,0.15,377.47,31.19,3.9
+ORD-10686,2024-10-23,East,Electronics,Online,9,401.83,0.0,3983.07,1144.21,4.2
+ORD-10687,2025-03-09,East,Clothing,Online,4,45.09,0.05,207.11,51.76,4.2
+ORD-10688,2024-11-20,West,Books,Online,3,16.94,0.15,56.46,7.21,3.7
+ORD-10689,2025-07-25,North,Books,Distributor,5,14.13,0.05,84.47,13.48,4.0
+ORD-10690,2025-12-28,North,Electronics,Online,4,581.39,0.1,2904.56,375.37,2.9
+ORD-10691,2025-08-03,South,Electronics,Online,7,375.07,0.1,3146.99,135.11,4.3
+ORD-10692,2025-11-10,North,Electronics,Online,5,535.02,0.0,3297.15,911.08,4.1
+ORD-10693,2025-11-21,East,Electronics,Retail Store,12,360.53,0.1,5348.68,1123.18,5.0
+ORD-10694,2024-03-06,Central,Electronics,Retail Store,3,391.57,0.15,1200.86,126.54,4.0
+ORD-10695,2024-07-03,South,Clothing,Retail Store,12,57.06,0.2,727.87,30.19,3.4
+ORD-10696,2025-06-10,East,Books,Online,7,17.89,0.05,147.79,19.28,4.0
+ORD-10697,2025-03-06,South,Clothing,Retail Store,14,70.74,0.0,1136.2,121.68,3.8
+ORD-10698,2024-02-06,North,Clothing,Online,10,76.48,0.1,774.23,146.17,4.3
+ORD-10699,2024-03-10,West,Electronics,Online,18,551.33,0.05,10158.44,1802.79,4.0
+ORD-10700,2025-01-14,South,Groceries,Online,9,11.88,0.0,120.8,15.89,3.2
+ORD-10701,2025-03-25,East,Clothing,Retail Store,6,69.96,0.0,484.31,105.12,3.0
+ORD-10702,2024-05-02,West,Books,Online,12,15.78,0.0,197.27,58.28,4.2
+ORD-10703,2024-05-05,Central,Books,Distributor,13,24.96,0.05,338.37,27.72,4.8
+ORD-10704,2024-04-04,North,Furniture,Online,9,303.22,0.0,2816.83,509.47,4.0
+ORD-10705,2025-02-16,East,Electronics,Online,11,405.82,0.0,5093.87,961.29,4.5
+ORD-10706,2024-01-06,Central,Electronics,Retail Store,9,357.4,0.0,3222.11,376.01,4.6
+ORD-10707,2025-02-21,East,Clothing,Retail Store,6,42.43,0.2,290.94,28.21,4.2
+ORD-10708,2024-12-13,North,Books,Online,6,16.98,0.0,113.99,24.32,3.5
+ORD-10709,2024-12-06,South,Furniture,Retail Store,18,374.52,0.0,7526.31,862.63,4.1
+ORD-10710,2025-05-10,West,Groceries,Online,13,17.68,0.05,268.8,23.93,4.7
+ORD-10711,2025-01-16,West,Clothing,Online,2,76.91,0.0,173.89,46.67,4.3
+ORD-10712,2025-06-15,South,Electronics,Retail Store,19,342.21,0.2,7684.37,372.73,4.4
+ORD-10713,2025-07-11,North,Furniture,Retail Store,14,316.59,0.2,5277.73,626.33,3.7
+ORD-10714,2025-11-02,South,Groceries,Online,1,12.81,0.05,15.75,3.04,3.9
+ORD-10715,2025-08-06,South,Groceries,Online,14,15.39,0.05,258.48,61.94,3.9
+ORD-10716,2025-01-12,West,Clothing,Retail Store,12,53.54,0.0,725.43,176.12,4.0
+ORD-10717,2024-12-25,Central,Electronics,Online,18,391.54,0.0,7914.2,2096.68,4.7
+ORD-10718,2024-06-21,North,Groceries,Distributor,10,15.66,0.0,165.82,36.07,2.6
+ORD-10719,2025-03-13,West,Electronics,Retail Store,10,364.5,0.0,4190.5,749.6,4.0
+ORD-10720,2024-04-11,West,Books,Distributor,6,19.63,0.0,121.85,20.3,4.0
+ORD-10721,2025-11-10,West,Electronics,Online,7,490.72,0.05,4233.8,585.9,3.2
+ORD-10722,2025-09-08,Central,Electronics,Retail Store,12,349.61,0.0,5080.36,874.06,4.4
+ORD-10723,2024-03-28,North,Clothing,Online,16,75.5,0.0,1243.99,134.91,3.6
+ORD-10724,2025-07-27,West,Clothing,Online,17,60.21,0.05,1224.43,181.55,3.8
+ORD-10725,2024-03-26,North,Clothing,Online,15,71.5,0.05,1103.72,155.27,5.0
+ORD-10726,2025-06-10,Central,Clothing,Online,12,65.54,0.0,928.15,81.31,4.6
+ORD-10727,2024-03-05,East,Books,Distributor,10,22.52,0.0,230.14,32.34,4.3
+ORD-10728,2024-12-22,North,Clothing,Retail Store,7,67.78,0.0,532.31,130.64,
+ORD-10729,2025-04-25,West,Clothing,Retail Store,15,73.5,0.0,1283.73,265.92,3.9
+ORD-10730,2025-06-16,West,Clothing,Retail Store,7,64.09,0.15,530.37,96.72,5.0
+ORD-10731,2024-11-01,East,Electronics,Retail Store,6,390.12,0.2,2585.21,256.95,4.5
+ORD-10732,2025-11-03,South,Clothing,Retail Store,17,45.58,0.05,953.18,231.53,3.6
+ORD-10733,2025-07-19,North,Electronics,Retail Store,12,478.69,0.05,6855.76,1577.75,3.2
+ORD-10734,2024-06-01,Central,Clothing,Retail Store,7,44.39,0.1,326.9,16.88,4.3
+ORD-10735,2025-05-04,North,Electronics,Retail Store,17,380.15,0.1,7544.81,1848.04,4.0
+ORD-10736,2025-06-17,Central,Books,Online,19,14.73,0.0,330.96,27.55,3.1
+ORD-10737,2024-08-31,East,Clothing,Distributor,7,61.76,0.0,468.3,98.95,4.3
+ORD-10738,2025-06-22,West,Books,Online,10,15.92,0.05,188.53,43.24,3.8
+ORD-10739,2025-10-17,West,Clothing,Online,10,63.97,0.05,783.19,100.26,4.3
+ORD-10740,2025-08-19,Central,Electronics,Distributor,14,528.53,0.0,8909.71,1886.06,4.3
+ORD-10741,2025-07-10,North,Groceries,Online,19,17.9,0.0,404.86,64.64,3.6
+ORD-10742,2025-04-08,Central,Clothing,Online,11,53.14,0.0,677.23,63.21,4.4
+ORD-10743,2024-07-16,North,Groceries,Online,16,15.44,0.0,263.71,21.59,3.7
+ORD-10744,2025-08-03,Central,Clothing,Online,12,62.27,0.05,895.66,67.95,3.7
+ORD-10745,2024-09-22,South,Clothing,Distributor,17,59.02,0.1,1094.4,56.53,3.7
+ORD-10746,2025-01-23,Central,Books,Retail Store,8,21.86,0.05,198.12,37.52,4.7
+ORD-10747,2024-08-17,North,Clothing,Online,8,49.56,0.0,427.57,83.67,3.8
+ORD-10748,2024-08-16,East,Furniture,Distributor,9,386.26,0.0,3747.78,675.36,4.8
+ORD-10749,2024-04-25,East,Groceries,Retail Store,19,11.38,0.15,224.74,35.33,5.0
+ORD-10750,2025-12-02,Central,Groceries,Distributor,12,17.96,0.05,267.26,15.69,3.6
+ORD-10751,2024-04-17,North,Books,Online,3,21.13,0.0,65.71,9.17,2.2
+ORD-10752,2024-03-03,North,Furniture,Online,1,254.07,0.0,259.46,65.13,4.6
+ORD-10753,2025-11-14,West,Clothing,Online,10,68.84,0.15,849.42,174.3,3.8
+ORD-10754,2025-02-09,North,Groceries,Online,16,11.26,0.1,205.15,25.94,3.5
+ORD-10755,2024-11-15,West,Clothing,Retail Store,10,69.88,0.15,775.14,17.77,3.6
+ORD-10756,2025-06-22,North,Groceries,Online,11,15.81,0.1,205.95,42.37,3.8
+ORD-10757,2024-10-06,Central,Clothing,Retail Store,16,45.99,0.05,806.15,201.33,4.8
+ORD-10758,2024-04-03,East,Electronics,Retail Store,10,336.47,0.05,51386.64,506.91,4.1
+ORD-10759,2025-06-16,Central,Groceries,Online,18,17.26,0.0,367.28,49.05,4.8
+ORD-10760,2024-05-08,North,Electronics,Online,13,394.09,0.1,5347.75,212.17,4.3
+ORD-10761,2025-02-07,South,Electronics,Retail Store,14,555.11,0.05,8844.12,1636.5,3.8
+ORD-10762,2025-11-23,East,Clothing,Distributor,15,69.43,0.0,1288.26,360.93,3.8
+ORD-10763,2025-11-14,North,Groceries,Online,12,16.78,0.15,248.46,38.3,4.3
+ORD-10764,2024-09-20,North,Books,Distributor,1,17.34,0.0,18.9,2.83,4.5
+ORD-10765,2025-07-23,South,Furniture,Retail Store,9,337.61,0.0,3630.58,803.94,4.6
+ORD-10766,2025-03-23,West,Electronics,Retail Store,3,571.0,0.0,51386.64,519.59,3.8
+ORD-10767,2024-12-15,West,Books,Online,10,15.1,0.15,169.05,18.54,4.1
+ORD-10768,2024-04-12,North,Electronics,Retail Store,3,403.06,0.2,1251.42,200.66,4.4
+ORD-10769,2024-10-01,North,Electronics,Retail Store,10,378.36,0.05,4138.64,584.46,3.8
+ORD-10770,2025-04-20,West,Furniture,Online,7,280.79,0.2,2285.27,129.51,3.3
+ORD-10771,2025-12-21,South,Clothing,Distributor,1,68.72,0.15,85.66,11.41,3.5
+ORD-10772,2024-01-04,West,Books,Distributor,3,19.69,0.15,59.13,6.34,3.9
+ORD-10773,2025-06-07,South,Groceries,Online,10,15.64,0.15,184.41,40.56,4.4
+ORD-10774,2025-09-09,South,Groceries,Retail Store,2,13.33,0.0,32.29,6.25,4.8
+ORD-10775,2025-11-25,South,Electronics,Retail Store,17,353.15,0.1,7430.42,852.55,3.2
+ORD-10776,2024-11-05,South,Furniture,Retail Store,15,258.05,0.05,4280.36,607.32,
+ORD-10777,2024-03-27,West,Clothing,Retail Store,14,72.95,0.1,1051.38,158.28,3.8
+ORD-10778,2024-07-16,East,Electronics,Online,4,477.65,0.0,2039.5,322.41,4.5
+ORD-10779,2025-09-12,West,Furniture,Online,16,278.04,0.1,5393.21,1019.53,3.7
+ORD-10780,2025-10-02,North,Furniture,Online,13,352.18,0.2,5581.81,355.82,3.7
+ORD-10781,2025-04-10,East,Electronics,Distributor,8,332.4,0.0,3082.67,507.14,3.2
+ORD-10782,2024-03-30,East,Clothing,Online,1,51.14,0.2,52.7,6.1,4.3
+ORD-10783,2024-03-30,Central,Groceries,Distributor,11,12.57,0.0,142.48,13.31,3.9
+ORD-10784,2024-12-15,East,Electronics,Online,16,581.05,0.0,10407.96,2333.24,3.6
+ORD-10785,2025-03-05,North,Clothing,Online,1,67.42,0.0,77.33,14.78,3.8
+ORD-10786,2024-01-24,West,Groceries,Distributor,1,16.06,0.1,16.19,2.1,4.7
+ORD-10787,2025-05-15,North,Groceries,Retail Store,8,10.54,0.05,98.76,21.06,3.4
+ORD-10788,2025-02-01,Central,Groceries,Online,10,12.16,0.0,138.13,34.09,3.5
+ORD-10789,2024-01-09,South,Clothing,Online,10,64.88,0.1,650.58,140.64,4.8
+ORD-10790,2024-03-10,West,Groceries,Online,9,13.92,0.0,128.24,20.83,4.0
+ORD-10791,2024-11-27,West,Electronics,Online,5,564.56,0.05,3142.78,398.97,4.4
+ORD-10792,2025-06-11,East,Furniture,Online,2,347.65,0.15,820.79,133.1,4.2
+ORD-10793,2025-08-25,East,Electronics,Retail Store,1,435.79,0.1,525.63,83.05,4.0
+ORD-10794,2024-11-10,North,Clothing,Online,2,68.98,0.1,152.8,25.82,3.8
+ORD-10795,2024-08-03,North,Furniture,Online,14,385.57,0.05,5795.43,1027.04,4.5
+ORD-10796,2025-12-07,West,Electronics,Online,15,439.46,0.2,8185.69,1227.79,4.7
+ORD-10797,2024-11-30,Central,Groceries,Online,9,16.28,0.0,163.28,19.89,4.7
+ORD-10798,2024-08-18,Central,Furniture,Distributor,2,375.36,0.0,809.85,163.8,3.3
+ORD-10799,2024-11-18,South,Furniture,Online,8,254.76,0.0,2262.83,259.73,4.8
+ORD-10800,2024-01-09,South,Electronics,Online,19,554.37,0.05,10561.89,1527.2,3.8
+ORD-10801,2024-08-08,South,Clothing,Retail Store,5,45.51,0.1,244.69,43.08,3.5
+ORD-10802,2025-01-11,West,Furniture,Distributor,10,326.72,0.1,3687.91,510.69,3.9
+ORD-10803,2025-11-01,West,Furniture,Retail Store,11,350.91,0.0,4745.7,775.97,4.5
+ORD-10804,2025-06-22,West,Electronics,Retail Store,7,480.94,0.0,3986.86,1095.16,4.3
+ORD-10805,2025-07-24,Central,Groceries,Distributor,9,14.96,0.1,160.92,32.19,3.8
+ORD-10806,2025-02-01,South,Books,Retail Store,9,21.41,0.2,218.89,20.97,4.5
+ORD-10807,2024-03-21,West,Clothing,Distributor,10,47.46,0.0,487.6,140.92,4.1
+ORD-10808,2024-10-12,East,Clothing,Online,14,49.76,0.0,764.63,132.56,3.7
+ORD-10809,2025-12-28,Central,Books,Retail Store,12,17.24,0.0,258.39,65.47,3.6
+ORD-10810,2024-02-02,South,Books,Distributor,2,21.17,0.05,42.8,3.94,4.2
+ORD-10811,2025-10-03,North,Clothing,Distributor,1,57.91,0.0,70.62,10.09,4.0
+ORD-10812,2025-05-14,South,Books,Online,8,16.93,0.0,158.59,24.48,3.2
+ORD-10813,2024-07-26,West,Books,Retail Store,18,24.59,0.1,474.0,25.25,4.5
+ORD-10814,2025-07-21,Central,Groceries,Online,1,13.87,0.0,16.56,3.15,3.7
+ORD-10815,2025-09-02,Central,Clothing,Retail Store,2,58.06,0.0,140.38,17.17,5.0
+ORD-10816,2024-02-01,North,Electronics,Online,13,425.62,0.0,5591.8,1227.52,3.2
+ORD-10817,2024-03-18,East,Electronics,Retail Store,9,364.12,0.2,3363.5,73.39,3.9
+ORD-10818,2025-04-30,North,Clothing,Retail Store,5,68.34,0.05,398.45,32.74,3.6
+ORD-10819,2025-12-30,South,Clothing,Online,4,58.14,0.0,290.62,85.21,3.4
+ORD-10820,2024-01-18,Central,Clothing,Online,13,42.59,0.0,556.89,125.2,
+ORD-10821,2025-04-30,Central,Clothing,Online,10,76.7,0.1,894.4,211.1,5.0
+ORD-10822,2024-04-09,North,Clothing,Retail Store,13,71.37,0.15,959.27,108.18,4.1
+ORD-10823,2025-04-19,North,Groceries,Retail Store,6,17.01,0.0,118.63,10.36,3.5
+ORD-10824,2025-03-31,West,Electronics,Retail Store,11,549.65,0.0,6988.27,1442.11,2.9
+ORD-10825,2024-03-07,East,Electronics,Online,17,559.84,0.0,9732.4,1974.05,3.0
+ORD-10826,2025-05-11,East,Groceries,Retail Store,7,13.54,0.1,110.88,3.69,3.7
+ORD-10827,2025-10-16,Central,Groceries,Retail Store,8,16.0,0.2,156.67,26.55,3.6
+ORD-10828,2025-09-22,Central,Books,Online,4,21.31,0.05,103.63,19.83,3.9
+ORD-10829,2024-01-22,Central,Books,Online,13,17.21,0.0,225.34,54.95,2.6
+ORD-10830,2024-06-28,West,Books,Online,1,16.66,0.1,17.68,2.45,3.9
+ORD-10831,2024-06-24,Central,Furniture,Online,5,230.5,0.1,1221.57,202.84,4.6
+ORD-10832,2024-11-26,West,Clothing,Online,14,65.74,0.0,1024.37,139.97,5.0
+ORD-10833,2024-04-14,Central,Furniture,Online,1,350.57,0.0,363.06,106.82,2.9
+ORD-10834,2025-09-15,East,Clothing,Online,19,69.39,0.0,1599.7,269.0,3.5
+ORD-10835,2025-07-21,North,Books,Online,8,17.8,0.1,170.05,11.17,3.5
+ORD-10836,2025-08-13,,Furniture,Online,8,246.95,0.1,2374.78,100.46,4.1
+ORD-10837,2024-05-24,Central,Clothing,Retail Store,11,58.33,0.1,673.27,114.43,3.3
+ORD-10838,2024-01-11,South,Furniture,Retail Store,13,308.43,0.15,4023.32,890.54,5.0
+ORD-10839,2025-10-26,East,Electronics,Online,9,563.15,0.0,6220.88,1723.65,4.0
+ORD-10840,2024-07-29,East,Electronics,Retail Store,17,551.2,0.0,10044.3,2355.02,3.9
+ORD-10841,2025-04-24,West,Electronics,Retail Store,19,562.34,0.0,12437.15,3705.42,5.0
+ORD-10842,2025-10-25,West,Books,Online,4,24.2,0.15,118.78,19.48,4.0
+ORD-10843,2024-01-27,South,Clothing,Online,14,76.72,0.05,1083.64,140.48,4.2
+ORD-10844,2024-01-04,Central,Groceries,Online,6,14.69,0.0,88.23,18.73,3.5
+ORD-10845,2024-01-04,Central,Groceries,Retail Store,19,10.93,0.0,207.88,20.28,3.2
+ORD-10846,2024-04-24,Central,Electronics,Online,5,337.56,0.1,1753.69,138.14,3.6
+ORD-10847,2024-02-07,East,Electronics,Online,6,420.37,0.1,2554.18,311.25,5.0
+ORD-10848,2025-08-21,North,Groceries,Retail Store,14,12.82,0.1,216.24,16.09,4.4
+ORD-10849,2025-03-18,Central,Furniture,Distributor,15,240.59,0.0,4155.12,1204.03,4.2
+ORD-10850,2025-12-16,North,Books,Online,3,25.44,0.2,95.01,18.91,3.4
+ORD-10851,2025-08-08,North,Electronics,Retail Store,11,367.76,0.1,4855.82,541.94,4.5
+ORD-10852,2025-12-04,South,Groceries,Online,7,19.13,0.1,166.15,30.91,3.2
+ORD-10853,2024-06-23,North,Groceries,Retail Store,12,17.35,0.1,220.61,26.41,3.1
+ORD-10854,2024-07-29,West,Electronics,Retail Store,11,488.06,0.2,5754.76,61.53,3.7
+ORD-10855,2025-09-12,East,Furniture,Retail Store,19,331.68,0.2,7640.0,413.51,5.0
+ORD-10856,2024-06-27,South,Books,Online,18,17.98,0.05,343.37,36.51,5.0
+ORD-10857,2024-02-11,North,Furniture,Online,13,326.36,0.05,4302.25,547.15,3.7
+ORD-10858,2025-05-03,South,Clothing,Retail Store,13,48.72,0.0,739.21,94.1,3.6
+ORD-10859,2025-08-07,West,Clothing,Online,18,75.76,0.15,1636.42,48.63,3.0
+ORD-10860,2025-12-07,West,Furniture,Distributor,4,264.32,0.1,1312.91,102.19,4.0
+ORD-10861,2025-11-08,South,Groceries,Online,14,12.8,0.0,220.75,61.65,4.1
+ORD-10862,2024-03-28,North,Groceries,Online,15,16.9,0.0,261.05,25.78,4.5
+ORD-10863,2025-07-17,East,Furniture,Online,3,328.16,0.2,1174.3,60.41,4.5
+ORD-10864,2025-09-09,West,Groceries,Online,17,14.56,0.15,299.82,36.36,3.9
+ORD-10865,2025-05-24,North,Electronics,Retail Store,14,485.76,0.2,7986.09,463.14,4.3
+ORD-10866,2025-08-21,West,Electronics,Online,7,358.06,0.05,3019.72,509.95,3.6
+ORD-10867,2025-09-03,North,Clothing,Retail Store,10,66.24,0.1,801.0,31.68,4.3
+ORD-10868,2024-11-21,South,Books,Retail Store,10,17.25,0.15,191.7,28.31,3.7
+ORD-10869,2024-01-30,West,Electronics,Distributor,18,388.67,0.0,7065.54,1441.13,4.3
+ORD-10870,2024-11-29,North,Electronics,Retail Store,19,358.79,0.0,7594.43,1745.3,4.2
+ORD-10871,2024-05-27,South,Clothing,Distributor,16,53.97,0.2,906.99,95.05,4.0
+ORD-10872,2024-03-24,North,Groceries,Distributor,13,13.48,0.0,180.22,31.78,4.5
+ORD-10873,2024-04-01,South,Electronics,Online,2,437.63,0.05,902.54,119.16,3.1
+ORD-10874,2025-05-24,West,Furniture,Distributor,18,244.28,0.1,5163.51,412.13,3.4
+ORD-10875,2025-01-03,South,Groceries,Distributor,3,12.24,0.1,41.35,5.79,3.8
+ORD-10876,2025-01-29,North,Furniture,Online,4,307.51,0.0,1396.01,119.68,3.1
+ORD-10877,2025-06-27,South,Electronics,Retail Store,2,349.8,0.1,829.7,84.81,3.8
+ORD-10878,2025-02-04,North,Electronics,Online,19,501.0,0.0,10822.97,2479.89,3.8
+ORD-10879,2025-04-04,West,Clothing,Retail Store,10,75.98,0.15,879.23,25.43,4.8
+ORD-10880,2024-03-03,Central,Clothing,Online,5,57.36,0.0,292.89,27.48,4.1
+ORD-10881,2025-09-13,North,Books,Retail Store,2,24.81,0.1,60.17,10.44,4.6
+ORD-10882,2024-11-23,West,Clothing,Online,8,45.54,0.1,405.12,47.61,4.2
+ORD-10883,2024-04-23,South,Groceries,Retail Store,14,10.89,0.0,158.36,40.6,3.7
+ORD-10884,2025-08-16,North,Books,Online,19,22.66,0.0,517.98,148.25,4.1
+ORD-10885,2025-06-20,West,Clothing,Retail Store,11,69.4,0.1,903.53,217.34,4.4
+ORD-10886,2024-02-08,South,Clothing,Online,12,72.35,0.0,879.5,152.71,4.7
+ORD-10887,2024-05-20,East,Books,Retail Store,16,14.68,0.0,246.14,34.0,3.9
+ORD-10888,2024-01-12,East,Electronics,Online,18,524.76,0.05,9481.26,1790.96,3.0
+ORD-10889,2024-07-16,East,Groceries,Online,6,13.89,0.2,88.96,10.52,3.0
+ORD-10890,2024-03-13,North,Groceries,Online,19,13.23,0.05,257.57,49.43,3.8
+ORD-10891,2025-06-02,South,Electronics,Distributor,10,361.72,0.0,4258.88,642.2,2.6
+ORD-10892,2025-01-16,West,Clothing,Online,18,77.86,0.2,1584.34,-9.47,5.0
+ORD-10893,2025-12-16,Central,Electronics,Retail Store,3,332.19,0.05,1240.59,125.55,4.4
+ORD-10894,2025-07-01,North,Electronics,Online,2,538.29,0.05,1278.25,113.73,3.6
+ORD-10895,2025-03-22,East,Clothing,Retail Store,17,65.02,0.05,1274.17,104.81,3.3
+ORD-10896,2025-01-06,Central,Furniture,Online,13,342.31,0.0,5015.43,1423.29,4.6
+ORD-10897,2024-02-09,South,Groceries,Online,4,16.91,0.0,68.54,5.69,3.3
+ORD-10898,2024-02-21,East,Books,Online,18,24.3,0.1,445.04,72.28,3.4
+ORD-10899,2025-03-25,Central,Groceries,Online,2,12.15,0.0,28.04,8.09,3.5
+ORD-10900,2024-01-04,Central,Furniture,Online,13,210.15,0.1,2734.76,298.67,4.1
+ORD-10901,2024-01-31,West,Furniture,Online,4,317.74,0.0,1284.02,251.62,4.4
+ORD-10902,2024-06-08,West,Furniture,Retail Store,2,273.69,0.0,577.19,134.53,4.7
+ORD-10903,2025-10-07,West,Electronics,Distributor,16,348.42,0.0,6806.12,1019.4,4.6
+ORD-10904,2024-12-01,South,Books,Online,17,16.23,0.05,307.56,49.24,4.0
+ORD-10905,2025-06-01,Central,Clothing,Distributor,3,53.94,0.1,190.47,39.95,4.6
+ORD-10906,2024-10-27,North,Electronics,Online,2,333.96,0.0,736.54,179.7,3.6
+ORD-10907,2024-05-06,North,Groceries,Online,12,11.01,0.0,137.82,35.54,2.9
+ORD-10908,2024-09-27,West,Furniture,Online,1,374.88,0.0,409.54,121.72,3.6
+ORD-10909,2024-03-07,Central,Electronics,Online,15,399.27,0.15,6124.42,529.59,3.5
+ORD-10910,2025-07-16,Central,Electronics,Online,18,580.2,0.0,12453.64,3043.17,3.6
+ORD-10911,2024-05-13,West,Clothing,Distributor,15,76.72,0.1,1203.22,195.66,3.4
+ORD-10912,2024-10-01,South,Groceries,Retail Store,5,11.78,0.0,64.43,14.6,3.7
+ORD-10913,2025-12-16,South,Electronics,Retail Store,4,508.03,0.0,2529.71,614.14,4.4
+ORD-10914,2025-03-08,East,Books,Online,13,21.21,0.1,316.52,61.7,5.0
+ORD-10915,2024-11-30,South,Books,Online,2,22.29,0.05,49.68,12.41,3.0
+ORD-10916,2025-01-31,East,Groceries,Retail Store,11,11.37,0.0,142.03,22.28,3.2
+ORD-10917,2025-07-26,North,Electronics,Online,9,365.91,0.2,3938.29,487.43,3.5
+ORD-10918,2024-07-04,South,Electronics,Online,15,335.69,0.0,5354.37,758.52,4.5
+ORD-10919,2025-04-09,Central,Books,Online,4,21.25,0.0,98.51,20.77,3.9
+ORD-10920,2025-09-29,West,Furniture,Online,15,387.59,0.0,7082.15,1736.96,3.6
+ORD-10921,2025-02-21,North,Clothing,Retail Store,14,66.19,0.05,1058.99,242.53,4.4
+ORD-10922,2024-11-21,South,Groceries,Online,5,16.9,0.1,93.9,11.5,4.6
+ORD-10923,2024-04-15,South,Electronics,Online,7,580.84,0.0,4212.08,808.38,4.0
+ORD-10924,2024-06-30,South,Groceries,Distributor,2,16.6,0.2,35.26,1.88,3.5
+ORD-10925,2025-11-21,West,Books,Distributor,9,14.48,0.1,161.11,10.82,4.2
+ORD-10926,2025-01-30,Central,Groceries,Online,5,18.3,0.2,103.88,3.88,3.9
+ORD-10927,2024-08-07,West,Clothing,Online,3,55.13,0.15,177.79,36.57,3.9
+ORD-10928,2024-11-01,East,Books,Retail Store,11,14.05,0.2,170.69,8.19,3.7
+ORD-10929,2025-02-25,North,Clothing,Online,11,60.26,0.1,758.43,185.4,4.6
+ORD-10930,2025-01-27,North,Groceries,Online,2,18.93,0.0,42.94,5.72,4.1
+ORD-10931,2025-05-25,Central,Groceries,Online,4,12.82,0.05,60.24,12.9,4.6
+ORD-10932,2024-07-06,West,Groceries,Online,2,14.92,0.1,31.75,4.96,4.8
+ORD-10933,2025-04-18,East,Furniture,Distributor,13,241.28,0.05,3644.73,759.24,4.3
+ORD-10934,2024-11-19,East,Electronics,Retail Store,7,330.58,0.1,2570.03,441.2,3.7
+ORD-10935,2025-11-17,Central,Electronics,Distributor,2,336.75,0.0,831.73,195.86,4.6
+ORD-10936,2024-04-25,Central,Clothing,Retail Store,4,68.17,0.15,283.42,57.88,4.3
+ORD-10937,2024-04-18,North,Clothing,Retail Store,19,73.11,0.0,1440.47,293.8,5.0
+ORD-10938,2024-12-03,South,Clothing,Retail Store,5,47.16,0.2,263.01,-1.33,4.2
+ORD-10939,2025-01-06,North,Furniture,Retail Store,14,261.9,0.0,4132.46,576.82,4.4
+ORD-10940,2025-05-19,South,Groceries,Online,9,12.26,0.0,129.38,30.51,4.2
+ORD-10941,2024-10-21,West,Books,Online,4,14.32,0.15,63.05,7.17,3.9
+ORD-10942,2025-10-29,South,Electronics,Retail Store,6,464.43,0.15,3423.1,430.22,3.8
+ORD-10943,2024-12-12,North,Groceries,Online,1,16.8,0.1,18.79,3.03,4.2
+ORD-10944,2024-04-04,East,Groceries,Online,15,16.33,0.2,252.84,16.23,4.3
+ORD-10945,2024-03-28,East,Clothing,Online,7,55.97,0.0,403.46,100.97,4.7
+ORD-10946,2025-12-11,West,Electronics,Retail Store,10,464.85,0.15,5778.79,948.75,4.2
+ORD-10947,2024-04-07,North,Groceries,Online,3,11.35,0.0,35.18,8.34,3.7
+ORD-10948,2025-11-22,South,Books,Online,16,15.85,0.05,313.61,66.6,3.8
+ORD-10949,2024-07-21,West,Groceries,Online,5,18.89,0.05,100.98,25.33,3.2
+ORD-10950,2024-03-09,West,Books,Online,11,23.14,0.0,260.47,54.96,5.0
+ORD-10951,2024-08-10,Central,Books,Distributor,17,25.07,0.05,458.59,122.79,3.7
+ORD-10952,2025-03-24,Central,Furniture,Online,14,375.0,0.1,6055.48,340.45,4.6
+ORD-10953,2024-11-08,Central,Clothing,Online,12,65.38,0.0,868.39,190.2,4.2
+ORD-10954,2025-07-27,East,Clothing,Online,17,75.42,0.2,1533.74,211.23,4.2
+ORD-10955,2025-03-22,Central,Books,Retail Store,4,19.0,0.05,87.61,14.02,3.9
+ORD-10956,2024-10-19,East,Electronics,Retail Store,19,315.98,0.0,6603.98,947.05,3.5
+ORD-10957,2025-04-08,Central,Clothing,Online,11,44.25,0.1,563.93,85.16,3.4
+ORD-10958,2025-12-10,South,Books,Online,8,15.31,0.0,152.22,24.39,5.0
+ORD-10959,2024-10-27,East,Furniture,Retail Store,5,227.16,0.0,1252.49,350.71,4.1
+ORD-10960,2024-04-22,West,Groceries,Distributor,15,13.67,0.1,212.91,23.1,4.7
+ORD-10961,2024-10-25,South,Furniture,Online,19,336.23,0.0,7040.33,835.37,4.8
+ORD-10962,2025-09-05,North,Books,Online,14,23.49,0.0,397.9,82.29,
+ORD-10963,2024-06-07,Central,Books,Online,1,21.08,0.1,22.22,2.6,4.3
+ORD-10964,2025-11-23,East,Furniture,Online,9,236.36,0.0,2631.37,266.03,4.0
+ORD-10965,2025-03-05,Central,Groceries,Retail Store,14,17.23,0.15,276.66,35.76,3.3
+ORD-10966,2025-03-15,South,Furniture,Distributor,8,273.86,0.1,2520.26,373.82,3.9
+ORD-10967,2024-08-19,Central,Clothing,Distributor,15,42.47,0.0,687.45,81.19,4.4
+ORD-10968,2025-11-02,West,Groceries,Retail Store,14,13.03,0.05,224.34,41.84,3.7
+ORD-10969,2024-01-27,West,Groceries,Online,2,13.48,0.0,27.2,5.57,3.8
+ORD-10970,2024-08-06,West,Electronics,Distributor,11,389.05,0.1,4599.05,920.71,3.9
+ORD-10971,2024-11-01,South,Electronics,Online,4,534.2,0.0,2359.99,376.53,5.0
+ORD-10972,2024-12-14,Central,Groceries,Online,10,17.34,0.2,194.07,6.74,2.9
+ORD-10973,2024-12-12,Central,Clothing,Retail Store,8,67.04,0.0,599.87,173.52,4.3
+ORD-10974,2024-04-17,West,Clothing,Online,16,47.0,0.1,779.56,119.64,3.8
+ORD-10975,2024-06-13,Central,Electronics,Retail Store,17,533.12,0.0,9572.06,822.92,3.6
+ORD-10976,2024-03-10,Central,Furniture,Distributor,9,331.89,0.0,3057.59,796.68,3.8
+ORD-10977,2025-02-21,West,Books,Retail Store,11,16.34,0.05,205.41,20.19,4.4
+ORD-10978,2024-09-13,East,Electronics,Retail Store,12,489.99,0.05,6395.38,1457.69,4.4
+ORD-10979,2025-02-17,Central,Furniture,Online,13,297.03,0.2,4407.54,595.62,4.1
+ORD-10980,2025-03-06,North,Books,Online,13,19.27,0.0,287.4,84.25,4.7
+ORD-10981,2025-05-27,East,Electronics,Retail Store,15,345.27,0.0,6087.16,1780.05,4.8
+ORD-10982,2025-02-03,Central,Groceries,Retail Store,19,15.16,0.0,327.4,45.96,4.5
+ORD-10983,2025-04-18,Central,Furniture,Distributor,16,227.99,0.0,4238.74,1053.83,3.7
+ORD-10984,2025-03-04,South,Books,Online,3,15.97,0.15,54.93,4.1,4.3
+ORD-10985,2025-04-21,North,Groceries,Online,10,11.69,0.2,51386.64,16.1,4.3
+ORD-10986,2025-03-26,South,Books,Online,9,25.45,0.15,264.35,36.08,
+ORD-10987,2024-08-18,Central,Electronics,Retail Store,10,391.91,0.0,4227.8,388.96,3.1
+ORD-10988,2024-06-28,East,Clothing,Retail Store,11,54.79,0.05,639.64,35.91,2.8
+ORD-10989,2025-07-28,North,Groceries,Distributor,14,13.4,0.1,224.48,9.59,4.0
+ORD-10990,2024-09-07,North,Electronics,Online,8,557.53,0.0,4842.11,523.66,4.2
+ORD-10991,2025-02-04,South,Electronics,Online,6,467.0,0.1,3185.84,276.16,3.3
+ORD-10992,2024-05-23,South,Electronics,Online,9,563.17,0.0,5316.75,1486.19,4.6
+ORD-10993,2024-11-10,North,Books,Online,17,17.6,0.0,331.37,64.32,4.1
+ORD-10994,2025-01-21,East,Groceries,Online,6,11.53,0.15,78.33,14.12,4.8
+ORD-10995,2025-04-01,East,Clothing,Retail Store,1,62.02,0.0,71.71,18.96,4.2
+ORD-10996,2025-01-19,North,Groceries,Online,19,13.61,0.2,292.6,41.46,3.4
+ORD-10997,2024-09-20,South,Clothing,Online,4,70.87,0.0,309.01,51.33,4.3
+ORD-10998,2025-12-03,West,Clothing,Retail Store,12,73.66,0.0,1096.42,296.09,4.4
+ORD-10999,2025-01-09,Central,Clothing,Retail Store,16,59.01,0.0,1065.09,259.08,3.7
+ORD-11000,2025-08-13,Central,Clothing,Online,6,76.97,0.0,555.13,135.17,3.1
+ORD-11001,2025-06-21,East,Electronics,Online,7,464.31,0.05,3847.89,974.85,4.1
+ORD-11002,2025-02-11,North,Books,Retail Store,6,17.25,0.0,117.93,24.97,3.4
+ORD-11003,2025-10-09,Central,Groceries,Retail Store,3,14.9,0.1,54.6,7.99,4.7
+ORD-11004,2024-04-03,Central,Furniture,Retail Store,3,216.72,0.15,670.87,134.73,3.8
+ORD-11005,2025-11-03,South,Clothing,Online,4,70.94,0.0,349.06,62.82,5.0
+ORD-11006,2025-09-12,East,Electronics,Retail Store,9,342.39,0.0,3735.8,965.87,2.7
+ORD-11007,2025-01-02,North,Books,Distributor,11,17.7,0.05,219.17,14.65,4.1
+ORD-11008,2025-06-19,Central,Books,Online,1,20.78,0.1,24.59,0.74,4.9
+ORD-11009,2025-01-14,West,Books,Online,17,14.52,0.05,278.88,47.75,3.5
+ORD-11010,2024-07-15,North,Furniture,Distributor,13,224.28,0.0,3111.35,299.3,3.9
+ORD-11011,2025-08-06,West,Electronics,Online,2,502.95,0.05,1206.74,325.63,3.8
+ORD-11012,2024-06-28,East,Electronics,Retail Store,17,334.38,0.05,6032.93,339.11,3.6
+ORD-11013,2024-08-17,East,Electronics,Distributor,1,443.81,0.0,478.62,113.91,4.1
+ORD-11014,2025-01-14,South,Electronics,Online,11,406.45,0.0,5051.25,674.57,3.2
+ORD-11015,2025-09-03,Central,Electronics,Retail Store,9,376.58,0.2,4098.4,790.42,3.9
+ORD-11016,2024-10-07,East,Books,Online,10,16.27,0.0,178.3,29.23,4.3
+ORD-11017,2024-12-26,Central,Electronics,Distributor,19,521.12,0.0,11121.99,956.52,3.9
+ORD-11018,2024-01-31,North,Electronics,Distributor,18,571.92,0.0,10400.33,893.66,3.4
+ORD-11019,2024-03-25,East,Groceries,Distributor,6,11.76,0.05,72.59,12.83,4.6
+ORD-11020,2024-02-10,South,Clothing,Online,12,76.55,0.05,931.18,253.35,4.4
+ORD-11021,2024-02-22,Central,Groceries,Retail Store,19,15.85,0.0,306.51,90.59,3.4
+ORD-11022,2025-09-26,East,Clothing,Distributor,14,65.1,0.05,1109.29,143.32,3.2
+ORD-11023,2025-09-06,West,Books,Retail Store,17,22.52,0.1,463.34,63.1,3.4
+ORD-11024,2025-08-22,North,Clothing,Retail Store,9,67.35,0.0,730.49,74.58,4.3
+ORD-11025,2024-02-10,West,Clothing,Online,6,71.51,0.2,434.94,41.27,4.2
+ORD-11026,2024-02-26,North,Groceries,Distributor,10,14.85,0.0,151.35,32.08,4.5
+ORD-11027,2024-07-23,South,Clothing,Online,16,61.2,0.0,1047.61,141.67,3.8
+ORD-11028,2025-02-16,South,Furniture,Online,18,268.29,0.2,5510.6,631.87,3.4
+ORD-11029,2024-08-31,North,Clothing,Distributor,14,45.79,0.15,694.41,140.92,4.6
+ORD-11030,2024-12-21,East,Electronics,Distributor,14,494.45,0.0,7763.88,622.74,3.7
+ORD-11031,2024-05-06,South,Groceries,Distributor,10,10.8,0.15,112.66,6.24,4.1
+ORD-11032,2025-06-17,East,Furniture,Online,7,259.61,0.05,2148.98,217.44,3.1
+ORD-11033,2024-08-17,West,Electronics,Online,9,340.44,0.0,3304.25,354.4,3.7
+ORD-11034,2024-02-18,North,Electronics,Online,10,366.5,0.15,3725.25,154.76,4.6
+ORD-11035,2025-06-26,West,Groceries,Online,16,16.25,0.1,308.26,51.7,3.6
+ORD-11036,2025-10-21,South,Furniture,Distributor,11,323.13,0.0,4356.61,446.96,4.5
+ORD-11037,2024-01-11,South,Groceries,Retail Store,16,14.29,0.1,229.42,44.16,2.6
+ORD-11038,2024-11-14,East,Books,Online,1,15.08,0.0,16.72,4.6,3.7
+ORD-11039,2025-08-26,West,Electronics,Online,15,432.01,0.0,7818.35,2219.23,3.9
+ORD-11040,2025-05-30,West,Groceries,Online,10,13.67,0.2,160.81,20.14,5.0
+ORD-11041,2025-09-17,North,Furniture,Distributor,19,339.68,0.05,7835.32,771.21,3.3
+ORD-11042,2024-10-30,East,Electronics,Retail Store,9,471.34,0.05,4682.25,345.39,
+ORD-11043,2024-09-28,South,Groceries,Online,10,14.92,0.05,163.05,17.29,4.6
+ORD-11044,2025-06-01,South,Books,Online,3,19.84,0.05,70.06,18.68,3.6
+ORD-11045,2024-04-22,Central,Furniture,Online,16,383.93,0.0,6378.5,1860.71,3.8
+ORD-11046,2024-06-23,North,Clothing,Online,14,69.23,0.2,1026.97,65.75,4.1
+ORD-11047,2025-03-14,East,Furniture,Distributor,17,299.46,0.1,5854.44,595.25,3.1
+ORD-11048,2025-05-02,East,Clothing,Retail Store,2,59.25,0.1,138.26,19.66,3.7
+ORD-11049,2024-03-28,South,Clothing,Online,5,42.95,0.05,221.15,26.35,4.8
+ORD-11050,2025-01-06,West,Clothing,Retail Store,17,75.93,0.0,1454.81,429.93,4.3
+ORD-11051,2024-09-23,East,Clothing,Online,1,53.49,0.0,58.36,7.51,3.9
+ORD-11052,2025-01-01,West,Electronics,Online,10,384.1,0.0,4322.44,696.83,4.1
+ORD-11053,2025-11-30,South,Groceries,Retail Store,8,19.49,0.0,193.24,33.71,4.3
+ORD-11054,2024-02-25,Central,Groceries,Online,18,16.97,0.1,311.21,17.9,4.5
+ORD-11055,2025-12-27,West,Groceries,Online,17,10.93,0.15,232.01,20.7,3.7
+ORD-11056,2024-11-24,South,Electronics,Retail Store,18,331.71,0.0,6641.47,1783.11,4.9
+ORD-11057,2025-07-17,Central,Clothing,Distributor,6,42.92,0.0,307.17,34.06,4.8
+ORD-11058,2024-11-05,Central,Clothing,Online,12,63.59,0.1,843.83,133.73,4.4
+ORD-11059,2024-08-15,East,Electronics,Retail Store,14,334.32,0.0,5044.34,854.81,3.5
+ORD-11060,2025-07-16,North,Electronics,Online,19,567.01,0.2,12846.66,225.05,3.4
+ORD-11061,2025-05-16,East,Clothing,Retail Store,1,75.73,0.0,88.72,7.34,3.8
+ORD-11062,2024-04-15,West,Groceries,Online,19,15.41,0.0,303.32,42.51,4.0
+ORD-11063,2025-05-29,South,Electronics,Retail Store,7,481.49,0.0,3963.72,371.01,2.9
+ORD-11064,2025-07-03,North,Groceries,Online,3,13.13,0.2,46.8,2.94,4.3
+ORD-11065,2024-10-10,East,Clothing,Distributor,12,44.3,0.0,583.12,150.59,4.8
+ORD-11066,2025-11-06,Central,Groceries,Distributor,15,17.14,0.1,316.53,59.61,4.3
+ORD-11067,2025-04-12,South,Clothing,Online,3,45.66,0.0,158.89,45.83,3.6
+ORD-11068,2024-08-31,East,Clothing,Retail Store,1,45.08,0.0,48.83,8.49,3.5
+ORD-11069,2024-01-08,North,Clothing,Online,18,53.2,0.15,959.9,154.27,4.2
+ORD-11070,2025-05-07,West,Books,Retail Store,18,14.15,0.0,297.62,67.37,3.9
+ORD-11071,2024-06-01,Central,Clothing,Online,3,57.63,0.0,181.89,23.24,4.3
+ORD-11072,2025-07-06,West,Clothing,Online,18,67.48,0.05,1444.26,175.89,4.4
+ORD-11073,2025-01-18,East,Clothing,Retail Store,18,70.85,0.15,1442.57,175.36,4.7
+ORD-11074,2024-12-06,North,Groceries,Online,19,15.94,0.0,338.12,86.31,3.3
+ORD-11075,2024-04-29,East,Electronics,Retail Store,5,543.66,0.0,2829.08,513.76,4.1
+ORD-11076,2025-06-03,Central,Clothing,Retail Store,11,56.63,0.2,733.65,22.09,3.8
+ORD-11077,2024-05-01,North,Clothing,Online,19,72.56,0.1,1435.77,356.88,3.9
+ORD-11078,2024-10-31,South,Books,Online,18,20.08,0.15,399.07,12.14,4.5
+ORD-11079,2025-09-02,Central,Clothing,Retail Store,12,50.03,0.1,725.78,174.4,4.6
+ORD-11080,2025-11-02,East,Clothing,Retail Store,4,75.99,0.1,373.81,77.75,4.8
+ORD-11081,2025-12-23,North,Books,Online,2,17.3,0.0,43.16,11.42,4.3
+ORD-11082,2025-11-30,North,Clothing,Online,5,42.94,0.0,266.1,67.82,3.9
+ORD-11083,2025-02-09,East,Electronics,Retail Store,2,380.52,0.1,866.6,65.69,3.8
+ORD-11084,2024-05-26,East,Electronics,Retail Store,4,414.01,0.1,1738.84,294.16,3.0
+ORD-11085,2025-09-04,Central,Electronics,Retail Store,2,409.86,0.2,991.52,145.24,4.8
+ORD-11086,2025-08-08,Central,Electronics,Online,15,456.66,0.05,8222.23,1801.09,3.8
+ORD-11087,2025-12-23,East,Clothing,Retail Store,12,73.79,0.0,1104.42,154.34,4.3
+ORD-11088,2025-04-20,East,Groceries,Retail Store,10,13.13,0.05,152.66,14.48,
+ORD-11089,2024-04-13,Central,Groceries,Online,16,15.19,0.1,251.61,25.71,3.3
+ORD-11090,2025-01-02,West,Electronics,Online,8,406.84,0.05,3663.79,588.28,3.4
+ORD-11091,2024-11-23,South,Clothing,Online,8,71.58,0.1,636.77,99.48,4.9
+ORD-11092,2025-09-07,West,Electronics,Retail Store,4,357.55,0.05,1731.42,414.03,4.2
+ORD-11093,2024-10-13,West,Books,Online,9,15.24,0.0,150.59,37.53,3.7
+ORD-11094,2024-08-27,South,Electronics,Retail Store,4,450.81,0.05,1950.83,397.49,3.9
+ORD-11095,2024-02-28,Central,Clothing,Retail Store,12,66.19,0.1,810.06,71.26,4.7
+ORD-11096,2025-09-01,South,Furniture,Online,19,353.19,0.2,8110.19,692.23,4.6
+ORD-11097,2025-07-05,East,Clothing,Retail Store,11,63.23,0.05,826.78,106.49,3.1
+ORD-11098,2024-01-31,East,Clothing,Retail Store,6,69.86,0.05,423.47,45.18,5.0
+ORD-11099,2024-11-12,West,Groceries,Online,14,14.03,0.05,217.68,12.46,
+ORD-11100,2024-12-16,Central,Electronics,Retail Store,16,323.87,0.05,5803.04,752.55,3.9
+ORD-11101,2024-12-08,South,Books,Retail Store,9,15.39,0.0,154.73,21.1,3.3
+ORD-11102,2025-11-01,South,Clothing,Online,5,43.39,0.15,266.73,34.89,4.6
+ORD-11103,2024-04-19,West,Groceries,Retail Store,14,13.46,0.2,195.47,-1.23,4.3
+ORD-11104,2024-08-11,Central,Groceries,Retail Store,4,14.96,0.05,64.41,7.38,3.1
+ORD-11105,2024-05-12,Central,Books,Online,19,18.28,0.05,363.02,23.54,3.9
+ORD-11106,2024-06-27,West,Electronics,Distributor,7,466.36,0.0,3463.52,765.83,5.0
+ORD-11107,2025-10-24,West,Furniture,Retail Store,7,296.51,0.05,2546.13,458.31,4.0
+ORD-11108,2025-11-17,West,Furniture,Retail Store,14,332.03,0.05,5740.48,741.93,3.6
+ORD-11109,2024-02-02,Central,Furniture,Online,1,330.05,0.1,333.67,20.83,3.4
+ORD-11110,2025-04-06,North,Clothing,Online,4,53.45,0.0,247.55,71.97,5.0
+ORD-11111,2024-06-18,East,Books,Online,3,18.15,0.1,57.6,9.13,4.5
+ORD-11112,2024-05-20,North,Books,Retail Store,8,21.02,0.0,176.22,40.43,4.8
+ORD-11113,2024-08-01,East,Clothing,Retail Store,11,63.47,0.1,749.1,110.04,4.1
+ORD-11114,2024-05-21,South,Clothing,Retail Store,4,53.33,0.1,223.62,46.39,4.8
+ORD-11115,2024-12-23,South,Books,Online,7,17.96,0.0,141.09,39.11,3.5
+ORD-11116,2025-12-27,Central,Books,Retail Store,15,22.33,0.05,418.23,58.22,4.1
+ORD-11117,2025-03-04,West,Electronics,Retail Store,18,489.8,0.15,10108.67,1585.1,4.2
+ORD-11118,2025-06-11,East,Clothing,Retail Store,1,46.86,0.1,55.32,4.46,4.8
+ORD-11119,2024-12-26,Central,Groceries,Retail Store,12,14.47,0.0,195.05,43.58,4.2
+ORD-11120,2024-01-11,North,Furniture,Distributor,1,370.69,0.05,371.96,53.12,3.6
+ORD-11121,2024-03-02,West,Clothing,Online,10,43.31,0.0,442.15,36.03,4.0
+ORD-11122,2024-07-15,North,Books,Retail Store,17,24.26,0.1,440.1,105.72,3.0
+ORD-11123,2024-06-26,South,Books,Distributor,16,15.96,0.1,270.84,59.87,2.6
+ORD-11124,2025-09-05,North,Books,Retail Store,5,20.09,0.0,121.54,17.5,4.5
+ORD-11125,2025-09-07,East,Groceries,Online,5,14.32,0.1,86.68,21.63,3.8
+ORD-11126,2025-09-15,West,Furniture,Distributor,15,211.82,0.1,3855.2,384.63,3.8
+ORD-11127,2025-04-10,West,Furniture,Online,16,374.77,0.1,6951.21,910.23,4.5
+ORD-11128,2025-02-10,East,Clothing,Online,6,58.38,0.0,398.98,106.64,4.8
+ORD-11129,2025-04-18,Central,Clothing,Online,1,76.35,0.0,88.72,13.04,4.3
+ORD-11130,2024-10-23,South,Clothing,Online,9,52.32,0.05,518.61,79.93,5.0
+ORD-11131,2025-05-04,North,Clothing,Online,12,73.19,0.0,1025.36,232.17,4.3
+ORD-11132,2025-08-02,North,Clothing,Online,9,75.21,0.05,811.11,67.89,4.2
+ORD-11133,2025-07-10,North,Groceries,Distributor,18,15.51,0.0,332.34,57.47,4.1
+ORD-11134,2025-03-24,East,Furniture,Online,16,246.48,0.0,4548.74,673.53,3.2
+ORD-11135,2024-02-12,East,Furniture,Retail Store,15,333.34,0.1,5072.02,907.34,4.6
+ORD-11136,2025-06-13,Central,Electronics,Distributor,1,463.22,0.0,547.14,60.14,2.5
+ORD-11137,2024-09-24,North,Electronics,Retail Store,17,570.02,0.1,10576.41,858.81,3.6
+ORD-11138,2025-06-26,South,Books,Online,15,19.27,0.0,342.7,81.05,4.0
+ORD-11139,2025-01-28,Central,Clothing,Online,8,51.67,0.05,468.99,41.91,3.5
+ORD-11140,2025-10-05,North,Electronics,Retail Store,12,352.34,0.0,5159.13,891.73,3.7
+ORD-11141,2024-09-04,East,Groceries,Retail Store,16,16.79,0.1,291.36,54.44,5.0
+ORD-11142,2025-11-10,North,Clothing,Retail Store,18,77.07,0.1,1709.85,339.24,4.7
+ORD-11143,2025-09-08,East,Electronics,Online,11,322.65,0.0,4297.87,433.54,3.6
+ORD-11144,2024-08-29,Central,Furniture,Retail Store,1,343.28,0.1,371.61,80.8,3.7
+ORD-11145,2024-12-18,South,Electronics,Retail Store,12,565.27,0.0,7600.95,1818.71,3.2
+ORD-11146,2025-01-22,South,Groceries,Retail Store,13,11.17,0.05,164.46,21.32,4.4
+ORD-11147,2025-07-15,East,Furniture,Distributor,2,229.83,0.0,547.97,135.92,3.9
+ORD-11148,2025-05-18,West,Electronics,Retail Store,16,501.83,0.05,9412.41,2025.79,2.8
+ORD-11149,2025-09-13,Central,Electronics,Retail Store,4,489.95,0.0,2376.59,504.3,4.1
+ORD-11150,2024-09-27,North,Clothing,Retail Store,17,44.48,0.15,826.08,105.63,4.3
+ORD-11151,2025-01-03,East,Electronics,Retail Store,11,540.29,0.05,6692.19,1449.76,4.6
+ORD-11152,2024-11-10,West,Groceries,Retail Store,7,15.21,0.05,117.92,32.41,4.0
+ORD-11153,2025-10-25,North,Electronics,Online,2,559.94,0.0,1374.15,284.84,3.8
+ORD-11154,2024-08-10,Central,Clothing,Retail Store,1,73.61,0.0,79.21,20.43,5.0
+ORD-11155,2025-03-04,South,Clothing,Retail Store,15,71.25,0.0,1225.4,298.68,4.0
+ORD-11156,2024-03-28,East,Clothing,Online,8,60.57,0.2,499.0,83.97,4.4
+ORD-11157,2025-09-12,Central,Electronics,Online,16,382.96,0.1,7428.37,1782.78,3.7
+ORD-11158,2024-10-07,West,Groceries,Retail Store,5,15.05,0.0,82.47,10.1,4.4
+ORD-11159,2024-09-05,Central,Books,Retail Store,18,15.21,0.1,297.03,19.72,3.1
+ORD-11160,2025-03-01,West,Electronics,Online,18,492.89,0.05,10163.32,1870.02,3.7
+ORD-11161,2024-12-30,South,Electronics,Online,2,351.17,0.0,789.89,141.27,3.3
+ORD-11162,2025-09-11,West,Books,Online,13,20.13,0.05,317.16,57.27,3.6
+ORD-11163,2025-01-22,West,Clothing,Distributor,18,43.96,0.0,896.15,229.03,4.8
+ORD-11164,2025-01-12,South,Electronics,Distributor,7,395.87,0.0,3128.86,891.65,3.6
+ORD-11165,2024-03-17,North,Electronics,Retail Store,2,377.66,0.1,774.98,94.42,4.4
+ORD-11166,2024-01-17,West,Groceries,Online,17,16.08,0.0,274.86,65.4,4.9
+ORD-11167,2024-10-17,East,Groceries,Retail Store,10,17.58,0.15,193.26,9.33,4.0
+ORD-11168,2025-12-29,West,Clothing,Retail Store,1,44.06,0.1,55.04,8.12,4.6
+ORD-11169,2025-10-31,North,Books,Distributor,16,24.2,0.15,475.91,4.66,4.3
+ORD-11170,2025-04-04,East,Clothing,Online,13,72.99,0.1,1098.02,154.63,4.1
+ORD-11171,2025-04-05,Central,Furniture,Online,2,271.61,0.15,628.8,78.58,4.5
+ORD-11172,2024-10-12,Central,Clothing,Retail Store,5,65.72,0.0,360.67,87.21,5.0
+ORD-11173,2024-05-09,Central,Furniture,Online,1,282.47,0.05,294.95,58.37,3.6
+ORD-11174,2024-01-07,South,Electronics,Retail Store,19,356.63,0.05,6789.89,908.81,3.4
+ORD-11175,2024-09-04,North,Electronics,Retail Store,1,457.74,0.2,496.46,-9.3,3.4
+ORD-11176,2024-08-19,East,Furniture,Online,16,225.54,0.0,3894.12,410.47,4.6
+ORD-11177,2024-05-19,East,Groceries,Online,10,18.41,0.05,192.86,51.89,4.7
+ORD-11178,2024-07-08,South,Electronics,Retail Store,12,564.56,0.1,7213.22,1680.05,3.7
+ORD-11179,2024-01-19,North,Clothing,Retail Store,16,71.58,0.0,1152.34,174.6,2.7
+ORD-11180,2025-03-19,North,Clothing,Online,18,62.25,0.15,1290.49,79.94,3.6
+ORD-11181,2025-11-08,South,Clothing,Online,3,62.07,0.0,229.38,40.37,4.3
+ORD-11182,2025-05-19,West,Groceries,Retail Store,1,19.36,0.0,22.7,5.26,4.0
+ORD-11183,2024-11-23,North,Groceries,Online,3,12.73,0.05,42.47,5.67,4.1
+ORD-11184,2024-11-02,North,Groceries,Retail Store,13,11.18,0.05,160.57,11.21,3.7
+ORD-11185,2024-08-12,South,Electronics,Retail Store,11,466.72,0.0,5527.75,932.06,4.6
+ORD-11186,2024-04-13,Central,Clothing,Online,2,53.84,0.0,111.48,15.31,4.2
+ORD-11187,2025-03-12,Central,Clothing,Retail Store,5,53.6,0.0,308.02,46.66,4.4
+ORD-11188,2025-02-17,East,Electronics,Retail Store,11,316.91,0.1,3979.07,262.02,4.1
+ORD-11189,2024-01-06,North,Electronics,Online,14,475.98,0.15,6675.13,1000.9,4.3
+ORD-11190,2024-10-30,North,Electronics,Retail Store,7,386.29,0.05,2984.62,509.95,4.3
+ORD-11191,2024-07-21,Central,Clothing,Distributor,19,48.76,0.0,990.53,138.27,3.4
+ORD-11192,2024-05-04,East,Clothing,Retail Store,19,43.46,0.05,860.81,152.23,4.2
+ORD-11193,2025-05-28,North,Electronics,Online,15,413.38,0.15,7290.07,826.66,4.5
+ORD-11194,2025-01-18,Central,Groceries,Retail Store,9,18.41,0.1,187.42,38.44,4.7
+ORD-11195,2025-04-07,East,Books,Online,17,18.04,0.0,355.2,103.12,4.2
+ORD-11196,2025-06-04,South,Electronics,Retail Store,14,498.35,0.0,8219.36,893.83,3.4
+ORD-11197,2025-12-17,East,Books,Retail Store,10,23.08,0.2,287.39,50.14,3.5
+ORD-11198,2025-08-09,South,Electronics,Online,9,403.59,0.15,4361.26,698.04,3.7
+ORD-11199,2025-03-28,Central,Books,Online,16,23.86,0.0,440.85,102.44,4.1
+ORD-11200,2025-10-03,West,Books,Distributor,11,22.3,0.15,299.15,26.13,3.9
+ORD-11201,2024-12-14,North,Electronics,Online,4,466.0,0.0,2086.15,324.73,3.3
+ORD-11202,2025-12-19,West,Groceries,Retail Store,19,10.51,0.0,248.79,20.21,3.3
+ORD-11203,2025-07-09,North,Books,Retail Store,2,14.42,0.1,34.32,8.45,2.7
+ORD-11204,2025-04-20,East,Books,Retail Store,14,25.89,0.05,421.42,79.41,2.1
+ORD-11205,2025-10-21,West,Books,Online,13,23.39,0.05,372.69,53.49,3.9
+ORD-11206,2025-01-11,North,Clothing,Online,12,75.75,0.2,1026.05,102.22,5.0
+ORD-11207,2025-06-10,West,Electronics,Online,1,558.62,0.15,659.25,9.17,5.0
+ORD-11208,2024-07-26,South,Groceries,Retail Store,10,10.68,0.0,114.37,13.52,3.4
+ORD-11209,2025-12-04,West,Clothing,Distributor,17,70.51,0.1,1487.25,248.58,4.1
+ORD-11210,2025-03-31,East,Clothing,Distributor,5,58.24,0.1,336.58,48.18,3.1
+ORD-11211,2025-07-24,North,Clothing,Online,14,70.42,0.05,1178.33,268.84,3.2
+ORD-11212,2024-12-02,West,Clothing,Online,17,42.24,0.2,800.71,100.03,3.3
+ORD-11213,2025-09-24,South,Electronics,Online,19,392.81,0.1,9078.75,1473.63,3.9
+ORD-11214,2024-02-24,Central,Groceries,Distributor,10,17.26,0.0,175.79,45.59,3.9
+ORD-11215,2024-03-24,Central,Electronics,Online,6,529.12,0.0,3264.96,310.23,4.2
+ORD-11216,2025-01-05,North,Groceries,Online,14,16.08,0.15,253.65,39.82,4.4
+ORD-11217,2025-06-18,West,Groceries,Retail Store,10,13.21,0.2,156.26,21.47,3.8
+ORD-11218,2025-08-13,South,Clothing,Retail Store,12,53.17,0.0,766.96,107.79,4.0
+ORD-11219,2024-11-17,West,Clothing,Online,15,76.8,0.0,1278.64,157.33,3.3
+ORD-11220,2025-04-19,East,Furniture,Retail Store,14,289.06,0.1,4703.76,362.41,3.2
+ORD-11221,2025-02-07,South,Books,Online,5,19.37,0.0,110.22,13.62,3.1
+ORD-11222,2025-12-02,West,Groceries,Online,15,15.47,0.0,287.76,56.18,4.4
+ORD-11223,2025-04-22,South,Furniture,Online,11,283.71,0.15,3630.61,126.48,3.8
+ORD-11224,2024-10-31,Central,Electronics,Online,18,464.22,0.15,9225.9,1384.28,2.9
+ORD-11225,2025-12-08,Central,Electronics,Distributor,13,431.73,0.15,6971.4,196.02,4.0
+ORD-11226,2024-03-19,North,Clothing,Retail Store,17,71.76,0.1,1252.51,44.98,3.3
+ORD-11227,2025-12-19,West,Books,Retail Store,19,24.91,0.0,589.67,88.59,5.0
+ORD-11228,2024-04-22,Central,Groceries,Online,19,18.89,0.2,372.68,8.28,3.7
+ORD-11229,2024-07-29,North,Electronics,Retail Store,15,467.36,0.0,7514.57,2235.63,4.4
+ORD-11230,2025-08-22,West,Books,Distributor,12,19.31,0.0,279.25,40.95,4.7
+ORD-11231,2025-06-19,Central,Furniture,Online,3,336.94,0.15,1196.02,64.41,3.4
+ORD-11232,2025-12-09,South,Books,Distributor,8,24.06,0.1,239.15,17.53,4.0
+ORD-11233,2025-07-01,East,Electronics,Retail Store,10,467.01,0.15,5544.94,483.78,4.3
+ORD-11234,2025-04-10,West,Clothing,Retail Store,15,67.2,0.0,1168.52,249.23,4.1
+ORD-11235,2024-09-09,South,Books,Online,12,23.0,0.2,299.82,45.58,4.2
+ORD-11236,2024-01-04,South,Furniture,Retail Store,9,331.75,0.1,2988.82,329.39,
+ORD-11237,2024-03-31,South,Groceries,Retail Store,3,17.22,0.1,53.25,8.93,4.3
+ORD-11238,2024-08-05,South,Books,Distributor,14,16.5,0.2,248.17,21.36,3.7
+ORD-11239,2024-01-30,West,Electronics,Distributor,9,449.56,0.0,4086.22,1087.87,4.2
+ORD-11240,2025-01-05,South,Electronics,Online,1,473.83,0.1,533.87,82.85,4.6
+ORD-11241,2025-07-21,South,Groceries,Distributor,6,10.52,0.1,75.38,7.07,4.4
+ORD-11242,2025-12-04,Central,Furniture,Distributor,17,364.07,0.1,7679.26,1419.04,4.2
+ORD-11243,2024-12-23,East,Electronics,Retail Store,3,479.71,0.15,1615.08,299.46,4.4
+ORD-11244,2025-09-30,Central,Clothing,Online,8,46.65,0.1,454.74,60.21,4.4
+ORD-11245,2025-12-20,West,Groceries,Online,10,17.85,0.0,222.45,66.11,4.9
+ORD-11246,2025-09-19,Central,Furniture,Online,2,339.07,0.0,823.75,225.21,4.0
+ORD-11247,2024-12-05,North,Furniture,Online,4,346.49,0.2,1546.86,36.09,4.1
+ORD-11248,2024-08-25,Central,Groceries,Distributor,18,14.03,0.2,273.04,41.8,4.6
+ORD-11249,2025-12-14,Central,Clothing,Online,12,72.75,0.2,1086.17,121.88,3.7
+ORD-11250,2024-06-25,North,Groceries,Retail Store,4,14.23,0.0,60.35,11.93,3.2
+ORD-11251,2024-10-27,South,Clothing,Retail Store,4,62.54,0.0,275.86,53.26,4.3
+ORD-11252,2024-02-24,East,Books,Retail Store,9,14.01,0.1,128.42,27.96,3.9
+ORD-11253,2025-08-02,East,Groceries,Online,14,16.3,0.1,273.45,44.95,3.3
+ORD-11254,2025-04-19,West,Electronics,Retail Store,14,508.91,0.0,8281.29,1642.14,4.3
+ORD-11255,2024-03-02,West,Books,Retail Store,4,20.81,0.1,84.98,3.46,4.9
+ORD-11256,2024-06-11,South,Clothing,Retail Store,14,59.88,0.0,884.83,158.05,3.0
+ORD-11257,2025-02-09,West,Electronics,Online,18,533.68,0.05,10938.61,2786.82,4.6
+ORD-11258,2025-01-29,Central,Electronics,Retail Store,5,498.97,0.0,2831.48,669.88,2.5
+ORD-11259,2025-08-08,East,Groceries,Online,1,13.0,0.0,15.6,1.42,3.8
+ORD-11260,2024-07-13,Central,Electronics,Retail Store,19,573.95,0.0,11629.56,3192.06,5.0
+ORD-11261,2025-11-06,West,Furniture,Online,10,337.31,0.2,4152.84,672.21,3.8
+ORD-11262,2024-11-20,Central,Electronics,Online,15,581.74,0.1,9694.34,1456.77,4.1
+ORD-11263,2025-08-23,Central,Clothing,Retail Store,7,76.97,0.2,649.5,-9.79,
+ORD-11264,2024-06-23,North,Clothing,Online,6,75.08,0.05,477.32,85.31,3.0
+ORD-11265,2024-01-27,Central,Clothing,Distributor,5,69.19,0.05,349.03,23.39,4.0
+ORD-11266,2024-02-10,North,Furniture,Distributor,5,319.7,0.0,1620.4,243.84,4.0
+ORD-11267,2024-09-29,Central,Electronics,Online,9,361.49,0.1,3556.47,598.77,
+ORD-11268,2025-11-26,Central,Clothing,Online,3,61.56,0.0,228.64,64.21,3.3
+ORD-11269,2024-02-05,South,Furniture,Online,16,347.77,0.1,5631.02,612.18,3.8
+ORD-11270,2024-09-26,North,Groceries,Distributor,10,15.19,0.15,165.89,32.22,3.4
+ORD-11271,2024-03-20,East,Electronics,Retail Store,18,549.42,0.15,10157.12,2102.92,3.4
+ORD-11272,2025-11-11,South,Electronics,Online,10,344.61,0.0,4248.62,359.56,4.7
+ORD-11273,2025-05-07,East,Electronics,Retail Store,6,417.85,0.05,2929.53,315.43,4.0
+ORD-11274,2025-07-10,North,Clothing,Online,10,60.21,0.0,716.75,169.27,3.7
+ORD-11275,2025-06-04,North,Furniture,Retail Store,3,287.82,0.0,1017.23,250.75,3.7
+ORD-11276,2025-04-24,East,Groceries,Retail Store,16,11.48,0.1,213.81,24.87,3.7
+ORD-11277,2025-07-18,West,Furniture,Online,14,237.64,0.05,3969.56,791.87,3.7
+ORD-11278,2024-01-06,South,Clothing,Retail Store,3,72.15,0.1,216.82,35.7,3.2
+ORD-11279,2025-09-23,South,Clothing,Online,12,59.44,0.0,867.42,210.57,3.8
+ORD-11280,2025-06-24,North,Electronics,Retail Store,11,328.16,0.2,4277.32,590.72,3.8
+ORD-11281,2025-06-23,South,Clothing,Retail Store,4,42.59,0.2,201.81,-0.22,3.5
+ORD-11282,2024-10-14,South,Furniture,Distributor,3,295.23,0.05,972.74,87.37,4.1
+ORD-11283,2025-08-07,South,Clothing,Online,15,47.92,0.15,862.56,29.5,4.1
+ORD-11284,2024-10-05,South,Electronics,Distributor,6,505.38,0.0,3320.97,946.96,3.7
+ORD-11285,2024-02-05,South,Groceries,Online,10,17.66,0.1,178.72,41.28,3.9
+ORD-11286,2025-10-24,West,Books,Distributor,5,16.74,0.15,102.68,18.53,5.0
+ORD-11287,2024-06-20,South,Electronics,Online,13,474.89,0.15,6535.1,200.48,5.0
+ORD-11288,2024-03-15,West,Clothing,Retail Store,1,47.56,0.15,51386.64,6.41,3.4
+ORD-11289,2025-03-29,West,Groceries,Online,7,13.23,0.05,106.98,10.29,3.5
+ORD-11290,2024-06-19,West,Furniture,Distributor,11,369.98,0.15,4306.72,370.57,3.4
+ORD-11291,2025-09-18,East,Groceries,Distributor,9,15.4,0.1,168.31,14.94,4.6
+ORD-11292,2024-11-19,Central,Clothing,Online,12,73.89,0.0,984.76,258.37,3.8
+ORD-11293,2024-01-04,South,Books,Retail Store,4,16.7,0.0,66.87,7.47,4.1
+ORD-11294,2025-11-25,Central,Books,Retail Store,9,17.96,0.1,200.06,34.44,5.0
+ORD-11295,2025-01-10,South,Electronics,Online,15,442.16,0.1,7484.16,1844.52,4.0
+ORD-11296,2024-07-10,North,Clothing,Retail Store,7,59.28,0.05,442.1,91.14,4.4
+ORD-11297,2025-05-09,Central,Clothing,Retail Store,3,77.92,0.2,273.31,-0.7,4.3
+ORD-11298,2025-01-22,Central,Electronics,Retail Store,17,345.9,0.1,6659.64,1529.9,3.6
+ORD-11299,2024-01-22,North,Furniture,Online,15,363.35,0.0,5489.45,1215.79,4.6
+ORD-11300,2025-07-08,East,Books,Distributor,13,24.36,0.05,376.76,58.54,3.5
+ORD-11301,2024-10-19,East,Electronics,Online,16,464.36,0.1,8172.74,1431.31,4.8
+ORD-11302,2025-05-25,South,Clothing,Retail Store,15,54.39,0.1,958.34,214.08,3.6
+ORD-11303,2025-10-15,East,Groceries,Online,15,15.17,0.05,278.44,44.54,3.7
+ORD-11304,2025-03-21,West,Furniture,Online,10,262.64,0.05,3026.66,520.25,3.3
+ORD-11305,2025-05-05,East,Clothing,Online,1,70.77,0.1,82.65,10.71,3.4
+ORD-11306,2024-07-04,East,Books,Online,12,19.98,0.1,254.95,11.72,3.7
+ORD-11307,2024-06-22,Central,Clothing,Retail Store,6,75.33,0.15,478.76,85.29,2.5
+ORD-11308,2024-10-29,South,Electronics,Retail Store,15,483.13,0.0,7996.46,862.1,3.9
+ORD-11309,2025-09-14,West,Electronics,Retail Store,9,453.87,0.1,4954.95,578.76,
+ORD-11310,2025-01-17,South,Books,Retail Store,18,22.53,0.05,458.59,64.25,4.5
+ORD-11311,2024-09-11,Central,Furniture,Online,12,300.71,0.0,3922.41,555.45,4.3
+ORD-11312,2025-07-23,,Clothing,Online,11,74.56,0.1,979.98,116.18,3.6
+ORD-11313,2025-09-14,Central,Electronics,Retail Store,18,364.8,0.1,7965.13,1321.91,3.7
+ORD-11314,2025-10-20,West,Clothing,Retail Store,10,77.04,0.05,944.0,116.59,3.9
+ORD-11315,2024-08-06,South,Books,Retail Store,8,23.75,0.1,204.18,13.87,4.9
+ORD-11316,2025-06-02,West,Clothing,Online,8,72.99,0.0,687.51,186.49,3.5
+ORD-11317,2025-03-06,South,Books,Retail Store,17,19.79,0.0,385.97,113.31,3.6
+ORD-11318,2024-11-23,South,Furniture,Online,15,360.7,0.0,6016.4,1088.3,3.3
+ORD-11319,2024-10-16,South,Clothing,Retail Store,4,53.04,0.05,233.16,29.6,3.1
+ORD-11320,2024-03-24,West,Books,Online,10,23.14,0.1,237.98,9.63,4.2
+ORD-11321,2024-07-19,South,Clothing,Retail Store,8,47.06,0.15,402.27,5.27,4.1
+ORD-11322,2025-02-05,East,Furniture,Online,13,265.27,0.1,3922.09,456.66,4.8
+ORD-11323,2025-10-09,East,Books,Retail Store,1,19.35,0.0,23.64,6.73,4.6
+ORD-11324,2025-09-24,North,Furniture,Online,14,268.02,0.0,4564.42,1098.91,5.0
+ORD-11325,2024-05-16,South,Clothing,Retail Store,15,55.93,0.0,878.02,137.71,4.0
+ORD-11326,2025-05-10,South,Books,Online,5,23.84,0.1,139.41,33.87,3.8
+ORD-11327,2024-03-02,South,Electronics,Retail Store,3,384.3,0.0,1176.98,205.18,3.2
+ORD-11328,2025-05-07,Central,Furniture,Online,12,344.15,0.05,4825.64,559.26,4.4
+ORD-11329,2024-09-06,South,Electronics,Online,5,334.9,0.1,1817.29,224.98,4.1
+ORD-11330,2024-11-24,East,Furniture,Retail Store,18,347.83,0.1,6964.22,533.04,4.4
+ORD-11331,2025-06-07,West,Electronics,Online,15,528.85,0.0,9353.58,2570.74,3.3
+ORD-11332,2024-11-06,West,Groceries,Online,19,14.12,0.0,296.76,47.32,4.2
+ORD-11333,2025-08-12,West,Electronics,Retail Store,11,510.07,0.1,51386.64,1178.28,4.1
+ORD-11334,2025-01-24,East,Groceries,Retail Store,18,18.74,0.05,382.26,53.74,4.1
+ORD-11335,2025-12-30,Central,Furniture,Distributor,1,354.13,0.0,442.54,123.19,3.6
+ORD-11336,2025-04-10,Central,Furniture,Online,6,280.28,0.15,1949.48,285.26,4.7
+ORD-11337,2024-08-04,South,Furniture,Retail Store,1,297.16,0.05,319.14,51.83,5.0
+ORD-11338,2025-07-19,North,Groceries,Retail Store,13,17.51,0.05,271.67,22.84,3.3
+ORD-11339,2024-10-24,South,Clothing,Online,10,52.53,0.0,578.73,161.13,4.4
+ORD-11340,2025-01-24,Central,Furniture,Retail Store,6,354.7,0.0,2411.72,483.07,2.3
+ORD-11341,2024-04-09,Central,Books,Online,6,17.94,0.0,111.29,15.88,4.4
+ORD-11342,2024-03-28,West,Clothing,Distributor,13,71.02,0.0,950.77,259.7,2.9
+ORD-11343,2025-02-23,West,Electronics,Retail Store,4,338.44,0.05,1548.02,103.68,3.7
+ORD-11344,2024-05-16,South,Books,Online,10,14.53,0.05,152.07,18.87,3.2
+ORD-11345,2025-12-29,East,Furniture,Online,12,389.58,0.15,5840.5,718.98,3.9
+ORD-11346,2025-09-16,North,Electronics,Online,5,549.75,0.2,3336.15,182.68,4.5
+ORD-11347,2025-05-26,East,Clothing,Online,5,73.78,0.0,433.46,80.14,2.9
+ORD-11348,2025-06-20,North,Electronics,Retail Store,7,571.85,0.0,4737.74,654.52,
+ORD-11349,2025-03-10,North,Electronics,Retail Store,12,433.35,0.1,5973.11,350.13,3.7
+ORD-11350,2024-02-14,Central,Groceries,Retail Store,5,13.08,0.2,66.39,-0.79,4.9
+ORD-11351,2024-10-13,Central,Electronics,Online,8,350.11,0.15,3075.21,122.03,4.3
+ORD-11352,2024-12-27,West,Groceries,Retail Store,11,15.01,0.0,185.52,53.74,3.3
+ORD-11353,2025-10-30,West,Books,Online,4,16.64,0.0,81.79,16.9,3.7
+ORD-11354,2024-06-09,South,Clothing,Online,11,75.68,0.0,878.1,164.71,4.9
+ORD-11355,2024-12-28,East,Groceries,Distributor,3,10.54,0.15,35.54,3.18,4.4
+ORD-11356,2024-09-08,West,Groceries,Retail Store,3,11.79,0.05,38.41,8.1,3.4
+ORD-11357,2024-04-08,East,Books,Retail Store,5,16.96,0.05,87.65,7.54,3.8
+ORD-11358,2024-03-16,South,Furniture,Distributor,6,245.81,0.05,1512.74,175.1,3.9
+ORD-11359,2024-09-23,South,Electronics,Online,1,375.96,0.0,410.21,92.01,3.7
+ORD-11360,2024-03-01,Central,Clothing,Distributor,19,65.62,0.1,1272.4,172.28,3.0
+ORD-11361,2024-02-19,South,Clothing,Retail Store,6,53.79,0.0,328.16,81.85,3.6
+ORD-11362,2024-09-13,Central,Electronics,Retail Store,16,481.06,0.1,8371.76,1903.44,4.8
+ORD-11363,2024-05-27,West,Clothing,Online,18,74.05,0.1,1400.0,295.6,3.8
+ORD-11364,2025-02-09,Central,Electronics,Online,16,477.69,0.1,8703.12,613.79,3.9
+ORD-11365,2024-01-13,East,Books,Online,16,22.33,0.0,358.75,35.92,4.1
+ORD-11366,2024-08-08,South,Furniture,Online,2,275.79,0.15,593.14,25.08,5.0
+ORD-11367,2024-11-26,North,Electronics,Online,8,358.13,0.1,3188.83,645.35,4.0
+ORD-11368,2025-12-04,East,Electronics,Retail Store,15,401.56,0.0,7473.55,2100.39,4.7
+ORD-11369,2025-04-08,South,Electronics,Retail Store,11,575.36,0.0,7332.49,2079.49,3.6
+ORD-11370,2025-10-04,North,Furniture,Online,1,321.93,0.1,392.71,37.55,3.8
+ORD-11371,2024-09-07,Central,Electronics,Retail Store,11,389.93,0.0,4656.46,1233.38,4.0
+ORD-11372,2024-11-24,Central,Furniture,Distributor,16,291.16,0.0,5181.85,1025.86,3.5
+ORD-11373,2024-11-02,South,Electronics,Retail Store,16,540.59,0.0,9555.85,2494.21,3.9
+ORD-11374,2025-10-09,West,Furniture,Retail Store,8,330.32,0.0,3228.09,647.68,4.5
+ORD-11375,2025-12-01,East,Furniture,Retail Store,5,310.92,0.05,1927.28,167.86,3.5
+ORD-11376,2025-12-03,East,Furniture,Online,6,369.33,0.1,2748.73,130.37,4.0
+ORD-11377,2025-07-02,West,Furniture,Online,6,331.04,0.0,2359.0,685.5,4.4
+ORD-11378,2025-01-02,East,Electronics,Distributor,7,488.54,0.1,3849.59,476.1,3.5
+ORD-11379,2025-01-29,Central,Electronics,Retail Store,6,366.24,0.0,2493.94,391.83,4.7
+ORD-11380,2025-12-16,North,Electronics,Retail Store,9,343.72,0.0,3850.96,609.94,4.0
+ORD-11381,2024-07-26,West,Groceries,Distributor,1,19.19,0.0,20.55,3.36,3.9
+ORD-11382,2024-09-10,Central,Books,Online,6,21.19,0.1,138.16,32.87,2.8
+ORD-11383,2025-10-16,Central,Books,Online,6,18.99,0.2,139.46,-0.87,3.8
+ORD-11384,2024-10-09,North,Clothing,Retail Store,3,63.2,0.05,207.91,16.88,4.2
+ORD-11385,2024-06-20,North,Clothing,Online,17,44.23,0.0,795.94,201.95,5.0
+ORD-11386,2025-02-13,West,Furniture,Retail Store,13,357.98,0.0,5305.58,1065.73,4.3
+ORD-11387,2024-08-25,Central,Groceries,Retail Store,18,12.45,0.0,242.29,26.23,4.7
+ORD-11388,2025-10-12,Central,Groceries,Retail Store,11,17.74,0.15,238.58,3.0,3.3
+ORD-11389,2025-10-25,Central,Groceries,Online,3,15.31,0.0,56.36,7.29,3.9
+ORD-11390,2024-08-11,North,Books,Retail Store,18,17.32,0.2,335.57,12.54,4.7
+ORD-11391,2025-01-21,East,Clothing,Online,9,43.09,0.05,439.08,25.52,3.5
+ORD-11392,2025-12-19,West,Groceries,Distributor,14,17.84,0.05,311.17,31.91,4.6
+ORD-11393,2025-06-25,West,Groceries,Online,8,12.09,0.15,114.64,19.19,4.4
+ORD-11394,2024-06-06,West,Furniture,Distributor,10,219.32,0.0,2311.12,619.83,4.2
+ORD-11395,2025-03-07,South,Books,Online,10,23.07,0.1,264.75,60.26,3.8
+ORD-11396,2025-03-28,,Electronics,Online,6,409.51,0.0,2837.4,470.39,3.4
+ORD-11397,2025-04-22,East,Books,Retail Store,11,18.67,0.15,238.92,17.98,5.0
+ORD-11398,2024-01-19,Central,Groceries,Online,14,12.72,0.05,179.18,49.27,4.4
+ORD-11399,2024-08-06,South,Electronics,Online,1,546.98,0.0,587.82,146.52,4.2
+ORD-11400,2025-09-15,South,Groceries,Retail Store,3,13.18,0.15,47.98,5.91,3.8
+ORD-11401,2024-06-25,North,Electronics,Retail Store,17,371.75,0.0,6700.67,911.62,4.0
+ORD-11402,2024-08-06,North,Groceries,Online,11,13.28,0.0,156.99,23.66,4.1
+ORD-11403,2024-08-23,Central,Groceries,Retail Store,19,12.33,0.1,253.12,36.29,4.2
+ORD-11404,2024-05-09,Central,Clothing,Distributor,12,53.44,0.05,669.61,116.69,4.4
+ORD-11405,2024-04-23,South,Books,Retail Store,13,15.0,0.15,202.55,1.62,3.5
+ORD-11406,2024-09-10,West,Electronics,Online,18,357.8,0.1,6998.42,1687.1,3.1
+ORD-11407,2025-09-30,East,Furniture,Online,13,285.07,0.1,4515.63,707.3,4.1
+ORD-11408,2024-01-02,Central,Clothing,Distributor,7,73.66,0.0,515.8,108.12,3.0
+ORD-11409,2024-07-25,South,Electronics,Online,11,330.47,0.0,3891.62,492.38,3.8
+ORD-11410,2024-02-14,Central,Clothing,Online,5,49.66,0.2,252.04,37.38,3.7
+ORD-11411,2025-02-13,South,Furniture,Retail Store,7,373.5,0.0,2980.71,721.92,4.3
+ORD-11412,2024-07-01,West,Furniture,Online,13,370.2,0.05,5112.56,388.22,5.0
+ORD-11413,2025-08-01,South,Clothing,Retail Store,3,66.46,0.0,238.85,50.37,2.8
+ORD-11414,2025-03-03,West,Books,Online,13,16.89,0.0,251.68,56.58,5.0
+ORD-11415,2025-07-26,South,Furniture,Retail Store,12,285.57,0.05,4098.13,978.74,3.9
+ORD-11416,2025-04-08,Central,Books,Distributor,6,16.53,0.1,114.91,8.66,4.2
+ORD-11417,2024-11-16,West,Clothing,Distributor,1,46.63,0.1,51.74,11.54,3.2
+ORD-11418,2025-09-20,South,Furniture,Distributor,14,278.4,0.15,4735.85,504.49,4.6
+ORD-11419,2024-12-13,Central,Clothing,Distributor,16,62.73,0.0,1122.95,113.68,4.0
+ORD-11420,2025-11-24,West,Clothing,Online,14,54.96,0.05,952.05,74.49,4.0
+ORD-11421,2025-12-27,East,Furniture,Distributor,8,319.95,0.0,3195.99,394.76,2.8
+ORD-11422,2025-03-05,North,Clothing,Distributor,13,52.67,0.1,785.31,72.41,4.0
+ORD-11423,2025-05-07,Central,Electronics,Retail Store,8,408.38,0.0,3817.51,722.31,4.5
+ORD-11424,2024-07-05,West,Furniture,Online,7,352.32,0.05,2623.34,576.41,3.9
+ORD-11425,2025-08-17,West,Clothing,Online,7,73.62,0.0,620.17,75.09,4.7
+ORD-11426,2025-05-05,Central,Clothing,Retail Store,5,53.59,0.15,312.91,69.9,4.7
+ORD-11427,2025-10-20,West,Groceries,Retail Store,19,15.64,0.15,364.12,14.76,3.6
+ORD-11428,2024-07-13,South,Furniture,Online,13,260.07,0.15,3605.53,493.46,5.0
+ORD-11429,2025-07-28,South,Books,Online,4,14.64,0.0,70.07,19.93,4.0
+ORD-11430,2024-12-09,North,Groceries,Retail Store,17,17.14,0.2,325.61,53.12,4.0
+ORD-11431,2024-05-15,North,Books,Online,3,16.05,0.0,50.38,11.21,4.1
+ORD-11432,2024-05-04,West,Groceries,Distributor,12,14.33,0.0,179.26,42.56,4.0
+ORD-11433,2025-02-14,Central,Electronics,Online,4,446.5,0.0,2036.77,223.08,2.4
+ORD-11434,2024-08-21,North,Clothing,Online,7,48.64,0.0,367.65,30.19,3.9
+ORD-11435,2024-03-15,East,Electronics,Online,13,340.53,0.05,4539.08,683.19,3.2
+ORD-11436,2024-11-07,North,Groceries,Distributor,19,13.63,0.0,286.55,28.57,5.0
+ORD-11437,2025-04-21,East,Clothing,Distributor,19,76.28,0.0,1685.58,267.51,5.0
+ORD-11438,2024-08-20,West,Furniture,Online,18,320.72,0.1,6231.63,493.69,4.5
+ORD-11439,2025-11-28,Central,Books,Online,5,18.58,0.15,115.08,23.78,3.9
+ORD-11440,2025-07-23,Central,Electronics,Online,2,325.51,0.1,777.88,173.94,3.4
+ORD-11441,2025-01-09,South,Clothing,Online,18,63.61,0.05,1291.63,303.75,3.6
+ORD-11442,2025-11-13,Central,Groceries,Retail Store,18,11.33,0.0,251.57,59.64,5.0
+ORD-11443,2024-11-12,West,Electronics,Online,6,461.49,0.15,3068.59,119.36,3.6
+ORD-11444,2024-04-11,South,Clothing,Retail Store,1,69.07,0.0,71.46,6.48,2.6
+ORD-11445,2024-01-27,South,Groceries,Online,13,14.31,0.0,187.69,42.02,4.6
+ORD-11446,2025-11-15,North,Electronics,Online,2,395.84,0.0,977.13,216.24,4.9
+ORD-11447,2025-12-01,Central,Clothing,Online,1,43.71,0.1,54.19,6.03,5.0
+ORD-11448,2025-06-23,South,Furniture,Online,18,214.46,0.0,4572.85,841.36,4.6
+ORD-11449,2024-03-16,South,Groceries,Online,10,14.37,0.1,147.39,20.28,4.7
+ORD-11450,2024-08-02,East,Electronics,Online,3,553.5,0.0,1782.19,236.65,4.0
+ORD-11451,2024-01-30,North,Books,Online,13,16.93,0.05,222.28,27.59,2.8
+ORD-11452,2024-02-07,Central,Books,Distributor,8,20.89,0.05,169.24,24.89,4.0
+ORD-11453,2024-06-28,West,Electronics,Online,11,499.76,0.0,5834.36,1240.96,4.4
+ORD-11454,2025-02-21,North,Furniture,Online,18,220.95,0.05,4545.06,1205.71,3.9
+ORD-11455,2024-02-17,North,Clothing,Online,5,47.51,0.1,241.37,35.84,3.9
+ORD-11456,2025-12-19,North,Groceries,Retail Store,13,13.48,0.05,218.33,47.13,3.4
+ORD-11457,2024-11-28,Central,Clothing,Distributor,16,66.12,0.0,1178.2,303.43,3.4
+ORD-11458,2024-07-11,East,Electronics,Retail Store,9,433.54,0.1,4158.42,228.6,5.0
+ORD-11459,2025-01-11,West,Electronics,Retail Store,19,513.23,0.0,11007.03,2462.13,5.0
+ORD-11460,2025-07-30,North,Books,Retail Store,9,24.41,0.0,263.03,48.94,4.0
+ORD-11461,2024-08-16,South,Clothing,Online,9,69.3,0.0,672.4,138.47,4.2
+ORD-11462,2024-02-04,East,Books,Distributor,17,25.91,0.05,445.6,28.27,3.4
+ORD-11463,2024-02-07,South,Clothing,Retail Store,13,69.16,0.0,910.47,254.36,4.4
+ORD-11464,2025-09-13,West,Books,Online,17,24.23,0.1,499.51,119.69,
+ORD-11465,2024-03-22,Central,Electronics,Online,16,539.74,0.0,8875.4,716.83,
+ORD-11466,2025-04-08,South,Electronics,Online,14,512.17,0.1,8307.33,638.12,4.3
+ORD-11467,2024-10-07,West,Books,Online,5,23.62,0.0,129.42,15.48,4.3
+ORD-11468,2025-07-21,Central,Books,Retail Store,8,25.22,0.1,240.94,48.64,4.3
+ORD-11469,2024-02-14,Central,Furniture,Online,17,295.54,0.1,5099.89,824.03,5.0
+ORD-11470,2025-10-17,North,Furniture,Retail Store,12,324.89,0.0,4773.21,568.08,5.0
+ORD-11471,2025-05-24,North,Clothing,Distributor,6,60.54,0.0,426.56,110.51,3.9
+ORD-11472,2024-11-23,Central,Clothing,Online,7,72.64,0.05,565.42,75.07,4.4
+ORD-11473,2024-05-31,Central,Electronics,Online,15,431.47,0.2,6806.73,553.99,4.1
+ORD-11474,2025-12-14,South,Books,Retail Store,4,23.84,0.2,118.64,7.74,3.6
+ORD-11475,2024-08-08,East,Furniture,Retail Store,3,353.88,0.0,1141.63,222.28,4.2
+ORD-11476,2024-12-24,East,Groceries,Online,15,19.16,0.1,322.64,43.76,4.4
+ORD-11477,2024-10-14,West,Electronics,Online,6,382.21,0.0,2518.66,353.64,4.1
+ORD-11478,2024-06-17,West,Electronics,Retail Store,15,506.6,0.0,8036.2,1393.5,3.5
+ORD-11479,2024-10-31,South,Groceries,Distributor,11,17.31,0.1,210.23,48.32,
+ORD-11480,2024-04-20,Central,Furniture,Online,19,378.53,0.05,7463.0,1236.15,3.7
+ORD-11481,2024-01-02,North,Groceries,Online,10,18.66,0.05,186.66,47.9,3.5
+ORD-11482,2024-07-30,North,Electronics,Distributor,17,469.85,0.15,8564.63,1079.38,4.2
+ORD-11483,2024-03-22,Central,Books,Online,17,20.95,0.0,366.03,91.19,4.3
+ORD-11484,2024-10-29,North,Groceries,Online,5,12.01,0.1,66.26,6.27,4.6
+ORD-11485,2025-09-21,Central,Books,Retail Store,19,25.7,0.0,593.49,150.68,3.5
+ORD-11486,2024-04-28,South,Electronics,Online,15,383.85,0.0,5990.43,827.58,3.7
+ORD-11487,2024-01-01,South,Furniture,Online,3,340.45,0.0,1021.35,86.1,4.9
+ORD-11488,2024-03-22,North,Furniture,Retail Store,1,353.24,0.2,363.04,5.58,3.9
+ORD-11489,2025-01-05,Central,Clothing,Retail Store,6,57.88,0.05,391.28,23.38,4.0
+ORD-11490,2024-07-19,South,Furniture,Retail Store,1,248.01,0.0,265.0,76.41,3.9
+ORD-11491,2024-12-23,North,Electronics,Online,7,366.02,0.1,2875.39,718.83,4.7
+ORD-11492,2024-01-22,East,Furniture,Retail Store,19,364.17,0.2,6968.99,1029.25,4.7
+ORD-11493,2024-08-31,North,Furniture,Retail Store,10,301.94,0.2,3270.67,12.39,4.7
+ORD-11494,2024-10-26,West,Furniture,Retail Store,1,226.22,0.05,249.38,63.04,4.0
+ORD-11495,2024-11-10,North,Electronics,Retail Store,10,508.6,0.0,5632.92,1372.35,3.5
+ORD-11496,2025-02-06,East,Furniture,Retail Store,5,255.03,0.05,1450.7,185.83,5.0
+ORD-11497,2025-07-23,South,Clothing,Distributor,17,73.55,0.15,1494.0,172.56,4.5
+ORD-11498,2024-12-07,North,Furniture,Retail Store,2,265.72,0.15,593.5,89.37,3.7
+ORD-11499,2025-09-06,North,Furniture,Online,15,246.05,0.15,4466.82,45.97,4.9
+ORD-10091,2025-08-10,South,Groceries,Retail Store,13,11.12,0.05,173.62,14.0,3.2
+ORD-10075,2024-12-13,Central,Electronics,Online,3,581.23,0.0,1950.9,380.74,4.5
+ORD-11264,2024-06-23,North,Clothing,Online,6,75.08,0.05,477.32,85.31,3.0
+ORD-10330,2025-02-03,West,Electronics,Retail Store,4,322.02,0.05,1464.09,221.23,4.3
+ORD-11349,2025-03-10,North,Electronics,Retail Store,12,433.35,0.1,5973.11,350.13,3.7
+ORD-10774,2025-09-09,South,Groceries,Retail Store,2,13.33,0.0,32.29,6.25,4.8
+ORD-11038,2024-11-14,East,Books,Online,1,15.08,0.0,16.72,4.6,3.7
+ORD-11285,2024-02-05,South,Groceries,Online,10,17.66,0.1,178.72,41.28,3.9
+ORD-11165,2024-03-17,North,Electronics,Retail Store,2,377.66,0.1,774.98,94.42,4.4
+ORD-10335,2025-08-13,South,Groceries,Online,11,14.51,0.15,191.86,16.96,4.0
+ORD-10685,2025-08-07,North,Books,Distributor,16,19.66,0.15,377.47,31.19,3.9
+ORD-10181,2024-04-21,South,Furniture,Online,13,339.3,0.0,4578.57,897.95,3.6

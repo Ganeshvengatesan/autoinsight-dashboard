@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+# User accounts and their uploaded datasets: never commit
+data/

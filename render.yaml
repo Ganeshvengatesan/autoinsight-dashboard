@@ -1,0 +1,12 @@
+# Render deployment blueprint for AutoInsight (free web service).
+# Render reads this file automatically when you choose  New + -> Blueprint.
+services:
+  - type: web
+    name: autoinsight
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    # Render gives the app a port in $PORT; Streamlit must listen on it on all interfaces.
+    startCommand: streamlit run app.py --server.port $PORT --server.address 0.0.0.0 --server.headless true
+    healthCheckPath: /_stcore/health
+    autoDeploy: true
